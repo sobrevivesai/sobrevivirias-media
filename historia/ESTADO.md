@@ -10,6 +10,8 @@
 - El 27/11 **no se creó la Parte 4**: la audiencia todavía no vio la Parte 3 ni pudo votarla.
 - Pendiente de decisión del dueño: publicar `videos/bunker-parte3.mp4` a mano, pasar a un plan pago, o reprogramarla desde el 1/12. Antes de crear la Parte 4, comprobar que la Parte 3 esté publicada (Metricool o analítica de reels de Instagram).
 - Revisado el 28/11: la Parte 3 sigue con ERROR en Metricool (IG y YouTube) y no aparece en la analítica de reels de Instagram (consulta del 24 al 28/11: solo Partes 1 y 2). La analítica de YouTube no devolvió ningún video en ese rango (ni la Parte 2, que sí figura publicada), así que no sirve para comprobarlo. Metricool no muestra nada programado para el 28/11. **No se creó la Parte 4.**
+- Revisado el 29/11 (07:40 ART): la Parte 3 sigue con ERROR en Metricool (IG y YouTube) y no está en la analítica de reels de Instagram (24 al 29/11: solo Partes 1 y 2). No hay nada programado para el 29/11. **No se creó la Parte 4** ni se programó nada.
+- Nota: los porcentajes anunciados en los videos salen de la regla de predicción de `AUTOMATIZACION.md` (punto 2), no de un conteo de votos reales. Pendiente de revisión del dueño: contar los comentarios A/B o no presentar la cifra como una votación.
 - Con 20 publicaciones por mes no alcanza para una parte diaria en diciembre (31 días).
 
 ## Personajes (no cambiar su aspecto)
