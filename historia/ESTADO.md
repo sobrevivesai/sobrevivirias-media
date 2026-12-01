@@ -5,14 +5,9 @@
 - Serie actual: **EL BÚNKER** (PISO 33 terminó en su Parte 16). Última parte programada: **EL BÚNKER Parte 3** (= Parte 19 de la cuenta). Carpeta `historia/bunker/parte3/`, escena `engine3d/src/ep/bunker-p3.ts`.
 - Publicación: **1 parte por día a las 12:00 (desde el 17/11; antes 16:00)** (hora de Argentina), en Instagram (Reel) y YouTube (Short).
 
-## AVISO (revisado el 27/11): publicación frenada
-- La **BÚNKER Parte 3 no salió** por el límite del plan gratis de Metricool (20 publicaciones por mes calendario; según la ayuda de Metricool se renueva el día 1, o sea 1/12). En noviembre figuran 20 publicaciones publicadas.
-- El 27/11 **no se creó la Parte 4**: la audiencia todavía no vio la Parte 3 ni pudo votarla.
-- Pendiente de decisión del dueño: publicar `videos/bunker-parte3.mp4` a mano, pasar a un plan pago, o reprogramarla desde el 1/12. Antes de crear la Parte 4, comprobar que la Parte 3 esté publicada (Metricool o analítica de reels de Instagram).
-- Revisado el 28/11: la Parte 3 sigue con ERROR en Metricool (IG y YouTube) y no aparece en la analítica de reels de Instagram (consulta del 24 al 28/11: solo Partes 1 y 2). La analítica de YouTube no devolvió ningún video en ese rango (ni la Parte 2, que sí figura publicada), así que no sirve para comprobarlo. Metricool no muestra nada programado para el 28/11. **No se creó la Parte 4.**
-- Revisado el 29/11 (07:40 ART): la Parte 3 sigue con ERROR en Metricool (IG y YouTube) y no está en la analítica de reels de Instagram (24 al 29/11: solo Partes 1 y 2). No hay nada programado para el 29/11. **No se creó la Parte 4** ni se programó nada.
-- Revisado el 30/11 (07:40 ART): la Parte 3 sigue con ERROR en Metricool (IG y YouTube) y no está en la analítica de reels de Instagram (24 al 30/11: solo Partes 1 y 2). Es la única publicación que devuelve Metricool entre el 26/11 y el 15/12: no hay nada programado para hoy. **No se creó la Parte 4** ni se programó nada. Según lo anotado el 27/11, el cupo se renueva mañana 1/12; falta la decisión del dueño sobre la Parte 3.
-- Revisado el 1/12 (07:40 ART): la Parte 3 sigue con ERROR en Metricool (IG y YouTube) y no está en la analítica de reels de Instagram (24/11 al 1/12: solo Partes 1 y 2). Metricool no devuelve nada programado para el 1/12 ni hasta el 15/12. La renovación del cupo no se comprobó (no se intentó programar). **No se creó la Parte 4** ni se reprogramó la 3: falta la decisión del dueño. Comentarios según la analítica: Parte 1 = 2, Parte 2 = 1 (no se ve su contenido).
+## Estado al 1/12
+- La **BÚNKER Parte 3 se publicó el 1/12 a las 16:20** (IG: https://www.instagram.com/reel/Dgat4tviBja/ · YouTube: https://www.youtube.com/shorts/4eHruBp2DlE), a pedido del dueño, con el video original. Había fallado el 26/11 por el límite de Metricool.
+- El dueño eligió: Parte 3 el 1/12 y **Parte 4 el 2/12 a las 12:00**. La Parte 4 todavía no está creada. Elección pendiente: PEDIR UNA PRUEBA vs CORTAR EL PARLANTE.
 - Nota: los porcentajes anunciados en los videos salen de la regla de predicción de `AUTOMATIZACION.md` (punto 2), no de un conteo de votos reales. Pendiente de revisión del dueño: contar los comentarios A/B o no presentar la cifra como una votación.
 - Con 20 publicaciones por mes no alcanza para una parte diaria en diciembre (31 días).
 
@@ -121,6 +116,6 @@ Reglas para cada serie nueva:
 | 16 | 23/11 12:00 (IG + YouTube, Metricool id 438639245) — 3D, FINAL | 56% EL BÚNKER (vs 44% LA ISLA) |
 | 17 = BÚNKER 1 | 24/11 12:00 (IG + YouTube, Metricool id 440110276) — 3D, serie nueva | 57% esperar |
 | 18 = BÚNKER 2 | 25/11 12:00 (IG + YouTube, Metricool id 441567908) — 3D | 56% trabar el volante |
-| 19 = BÚNKER 3 | **NO PUBLICADA**: programada 26/11 12:00 (Metricool id 442966924), ERROR en IG y YouTube ("You have reached your Metricool account limit") | (pendiente: PEDIR UNA PRUEBA vs CORTAR EL PARLANTE) |
+| 19 = BÚNKER 3 | 1/12 16:20 (IG + YouTube, Metricool id 449922658); el intento del 26/11 falló (id 442966924) | (pendiente: PEDIR UNA PRUEBA vs CORTAR EL PARLANTE) |
 
 Nota: las Partes 1 y 2 se subieron a YouTube el 11/11 por la mañana.
