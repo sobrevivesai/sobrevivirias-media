@@ -2,8 +2,11 @@
 
 ## Datos fijos
 - Cuenta: Instagram @sobrevivirias.z (Metricool blogId 8008179, zona horaria America/Argentina/Buenos_Aires).
-- Serie actual: **EL BÚNKER** (PISO 33 terminó en su Parte 16). Última parte programada: **EL BÚNKER Parte 3** (= Parte 19 de la cuenta). Carpeta `historia/bunker/parte3/`, escena `engine3d/src/ep/bunker-p3.ts`.
+- Serie actual: **EL BÚNKER** (PISO 33 terminó en su Parte 16). Última parte programada: **EL BÚNKER Parte 4** (= Parte 20 de la cuenta). Carpeta `historia/bunker/parte4/`, escena `engine3d/src/ep/bunker-p4.ts`.
 - Publicación: **1 parte por día a las 12:00 (desde el 17/11; antes 16:00)** (hora de Argentina), en Instagram (Reel) y YouTube (Short).
+
+## Estado al 2/12
+- **BÚNKER Parte 4 (LA PRUEBA) programada para el 2/12 a las 12:00** (IG + YouTube, Metricool id 450801022). Elección pendiente: ABRIR LA ESCOTILLA vs QUEDARTE ABAJO. La Parte 5 (3/12) aún no está creada. Límite de 20 publicaciones/mes de Metricool: revisar si falla.
 
 ## Estado al 1/12
 - La **BÚNKER Parte 3 se publicó el 1/12 a las 16:20** (IG: https://www.instagram.com/reel/Dgat4tviBja/ · YouTube: https://www.youtube.com/shorts/4eHruBp2DlE), a pedido del dueño, con el video original. Había fallado el 26/11 por el límite de Metricool.
@@ -50,6 +53,8 @@
 - Desde la Parte 3 (`bunker-p3.ts`): barra de hierro que se dobla (`setBar(on, bend, slide)`); `drawMon` admite `point` (ella señala) y `climb` (la criatura sale del cuadro hacia arriba).
 - Hilos: ¿quién es ella y cómo sabe tu nombre? ¿Es verdad lo de tu hermano y de dónde sacó su llave? ¿Por qué la criatura no la ataca (como Lucía en PISO 33: ¿la obedece o le teme?)? ¿por qué la ciudad está en silencio? El nombre del protagonista y el del hermano no se dicen.
 - Desde la Parte 2 (`bunker-p2.ts`): monitor dinámico `drawMon({creep, zoom, expr, key})` con la mujer (`ELLA` en castdefs: pelo negro largo, ropa gris) y la criatura; volante amarillo que gira (`parts.wheel`); llave dorada 3D (`parts.keyProp`); luz `red`.
+
+- Parte 4, LA PRUEBA: ganó pedir una prueba (57%). Ella alza la llave y susurra algo que solo tu hermano sabía (te escondías en el armario del sótano). La barra casi cede. Por el parlante, voz de tu hermano: "¡Soy yo! ¡Estoy vivo! ¡No abras! ¡Ella no está sola!". Ella le arranca el micrófono, sonríe y dice: "Se acabó el tiempo. Abre, o tu hermano muere." **Elección pendiente:** A) ABRIR LA ESCOTILLA / B) QUEDARTE ABAJO. (La barra está muy doblada; la criatura sigue sobre la escotilla.)
 
 ## Correcciones de coherencia (aplicar desde la Parte 6)
 - **Agua:** los 50 L quedaron en el departamento del piso 33. Fuera del edificio el contador de agua tiene que mostrar solo lo que llevan encima (por ejemplo 2 L en las mochilas), no 50 L.
@@ -116,6 +121,7 @@ Reglas para cada serie nueva:
 | 16 | 23/11 12:00 (IG + YouTube, Metricool id 438639245) — 3D, FINAL | 56% EL BÚNKER (vs 44% LA ISLA) |
 | 17 = BÚNKER 1 | 24/11 12:00 (IG + YouTube, Metricool id 440110276) — 3D, serie nueva | 57% esperar |
 | 18 = BÚNKER 2 | 25/11 12:00 (IG + YouTube, Metricool id 441567908) — 3D | 56% trabar el volante |
-| 19 = BÚNKER 3 | 1/12 16:20 (IG + YouTube, Metricool id 449922658); el intento del 26/11 falló (id 442966924) | (pendiente: PEDIR UNA PRUEBA vs CORTAR EL PARLANTE) |
+| 19 = BÚNKER 3 | 1/12 16:20 (IG + YouTube, Metricool id 449922658); el intento del 26/11 falló (id 442966924) | 57% pedir una prueba |
+| 20 = BÚNKER 4 | 2/12 12:00 (IG + YouTube, Metricool id 450801022) — 3D | (pendiente: ABRIR vs QUEDARTE ABAJO) |
 
 Nota: las Partes 1 y 2 se subieron a YouTube el 11/11 por la mañana.
