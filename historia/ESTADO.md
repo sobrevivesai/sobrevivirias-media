@@ -2,8 +2,11 @@
 
 ## Datos fijos
 - Cuenta: Instagram @sobrevivirias.z (Metricool blogId 8008179, zona horaria America/Argentina/Buenos_Aires).
-- Serie actual: **EL BÚNKER** (PISO 33 terminó en su Parte 16). Última parte programada: **EL BÚNKER Parte 4** (= Parte 20 de la cuenta). Carpeta `historia/bunker/parte4/`, escena `engine3d/src/ep/bunker-p4.ts`.
+- Serie actual: **EL BÚNKER** (PISO 33 terminó en su Parte 16). Última parte programada: **EL BÚNKER Parte 5** (= Parte 21 de la cuenta). Carpeta `historia/bunker/parte5/`, escena `engine3d/src/ep/bunker-p5.ts`.
 - Publicación: **1 parte por día a las 12:00 (desde el 17/11; antes 16:00)** (hora de Argentina), en Instagram (Reel) y YouTube (Short).
+
+## Estado al 3/12
+- **BÚNKER Parte 5 (SIN AIRE) programada para el 3/12 a las 12:00** (IG + YouTube, Metricool id 452374708). Parte 4 publicada el 2/12 (IG: https://www.instagram.com/reel/Dgc2rs3igOk/ · YouTube: https://www.youtube.com/shorts/bSmIlLYzwog). Elección pendiente: TAPAR EL DUCTO vs SALIR A PELEAR. Sigue pendiente la revisión del dueño sobre los porcentajes (regla de predicción, no votos contados).
 
 ## Estado al 2/12
 - **BÚNKER Parte 4 (LA PRUEBA) programada para el 2/12 a las 12:00** (IG + YouTube, Metricool id 450801022). Elección pendiente: ABRIR LA ESCOTILLA vs QUEDARTE ABAJO. La Parte 5 (3/12) aún no está creada. Límite de 20 publicaciones/mes de Metricool: revisar si falla.
@@ -55,6 +58,9 @@
 - Desde la Parte 2 (`bunker-p2.ts`): monitor dinámico `drawMon({creep, zoom, expr, key})` con la mujer (`ELLA` en castdefs: pelo negro largo, ropa gris) y la criatura; volante amarillo que gira (`parts.wheel`); llave dorada 3D (`parts.keyProp`); luz `red`.
 
 - Parte 4, LA PRUEBA: ganó pedir una prueba (57%). Ella alza la llave y susurra algo que solo tu hermano sabía (te escondías en el armario del sótano). La barra casi cede. Por el parlante, voz de tu hermano: "¡Soy yo! ¡Estoy vivo! ¡No abras! ¡Ella no está sola!". Ella le arranca el micrófono, sonríe y dice: "Se acabó el tiempo. Abre, o tu hermano muere." **Elección pendiente:** A) ABRIR LA ESCOTILLA / B) QUEDARTE ABAJO. (La barra está muy doblada; la criatura sigue sobre la escotilla.)
+
+- Parte 5, SIN AIRE: ganó quedarte abajo (66%). No abres; bajas al monitor. Ella deja de sonreír: "Como quieras. Respira mientras puedas." La criatura baja de la escotilla y sale del cuadro. Silencio, la barra queda quieta (muy doblada). El ventilador del filtro de aire se detiene: sin filtro el aire dura pocas horas. Algo raspa dentro del ducto, desde afuera, y entre las aspas quietas aparecen dos ojos amarillos. **Elección pendiente:** A) TAPAR EL DUCTO / B) SALIR A PELEAR (abrir la escotilla).
+- Desde la Parte 5 (`bunker-p5.ts`): `parts.eyes` (ojos amarillos con pupila detrás de las aspas del ventilador del filtro), ventilador que se detiene en un ángulo que deja ver los ojos (`fanRot`, `TIM.stop`), `fanCam(d0,d1)` = primer plano del ventilador. Hilos nuevos: ¿cómo cortó ella el filtro desde afuera? ¿La criatura entra por el ducto? ¿El hermano sigue vivo (pasaron los 10 minutos)?
 
 ## Correcciones de coherencia (aplicar desde la Parte 6)
 - **Agua:** los 50 L quedaron en el departamento del piso 33. Fuera del edificio el contador de agua tiene que mostrar solo lo que llevan encima (por ejemplo 2 L en las mochilas), no 50 L.
