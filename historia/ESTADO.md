@@ -2,8 +2,11 @@
 
 ## Datos fijos
 - Cuenta: Instagram @sobrevivirias.z (Metricool blogId 8008179, zona horaria America/Argentina/Buenos_Aires).
-- Serie actual: **EL BÚNKER** (PISO 33 terminó en su Parte 16). Última parte programada: **EL BÚNKER Parte 5** (= Parte 21 de la cuenta). Carpeta `historia/bunker/parte5/`, escena `engine3d/src/ep/bunker-p5.ts`.
+- Serie actual: **EL BÚNKER** (PISO 33 terminó en su Parte 16). Última parte programada: **EL BÚNKER Parte 6** (= Parte 22 de la cuenta). Carpeta `historia/bunker/parte6/`, escena `engine3d/src/ep/bunker-p6.ts`.
 - Publicación: **1 parte por día a las 12:00 (desde el 17/11; antes 16:00)** (hora de Argentina), en Instagram (Reel) y YouTube (Short).
+
+## Estado al 4/12
+- **BÚNKER Parte 6 (LA VOZ DEL DUCTO) programada para el 4/12 a las 12:00** (IG + YouTube, Metricool id 453931803). Parte 5 publicada el 3/12 (IG: https://www.instagram.com/reel/DgfcdPHgS4C/ · YouTube: https://www.youtube.com/shorts/cXdNKZudQXk). Ganó TAPAR EL DUCTO (58%, regla de predicción). Elección pendiente: HUIR POR LA ESCOTILLA vs AGUANTAR ADENTRO. Sigue pendiente la revisión del dueño sobre los porcentajes y el límite de 20 publicaciones/mes de Metricool.
 
 ## Estado al 3/12
 - **BÚNKER Parte 5 (SIN AIRE) programada para el 3/12 a las 12:00** (IG + YouTube, Metricool id 452374708). Parte 4 publicada el 2/12 (IG: https://www.instagram.com/reel/Dgc2rs3igOk/ · YouTube: https://www.youtube.com/shorts/bSmIlLYzwog). Elección pendiente: TAPAR EL DUCTO vs SALIR A PELEAR. Sigue pendiente la revisión del dueño sobre los porcentajes (regla de predicción, no votos contados).
@@ -61,6 +64,9 @@
 
 - Parte 5, SIN AIRE: ganó quedarte abajo (66%). No abres; bajas al monitor. Ella deja de sonreír: "Como quieras. Respira mientras puedas." La criatura baja de la escotilla y sale del cuadro. Silencio, la barra queda quieta (muy doblada). El ventilador del filtro de aire se detiene: sin filtro el aire dura pocas horas. Algo raspa dentro del ducto, desde afuera, y entre las aspas quietas aparecen dos ojos amarillos. **Elección pendiente:** A) TAPAR EL DUCTO / B) SALIR A PELEAR (abrir la escotilla).
 - Desde la Parte 5 (`bunker-p5.ts`): `parts.eyes` (ojos amarillos con pupila detrás de las aspas del ventilador del filtro), ventilador que se detiene en un ángulo que deja ver los ojos (`fanRot`, `TIM.stop`), `fanCam(d0,d1)` = primer plano del ventilador. Hilos nuevos: ¿cómo cortó ella el filtro desde afuera? ¿La criatura entra por el ducto? ¿El hermano sigue vivo (pasaron los 10 minutos)?
+
+- Parte 6, LA VOZ DEL DUCTO: ganó tapar el ducto (58%). Arrancas el colchón de la litera y lo aprietas contra el filtro (tapa los ojos); empujas un quinto barril de agua para trabarlo. El raspado se detiene. El aire se pone pesado y el foco tiembla. Detrás del colchón, la voz de tu hermano (la misma del parlante): "Soy yo. Ábreme. Tengo frío." Pero tu hermano estaba afuera y la cámara de la escotilla está vacía (ni ella ni la criatura). Algo empuja el colchón (se infla hacia adentro) y el barril se corre. **Elección pendiente:** A) HUIR POR LA ESCOTILLA / B) AGUANTAR ADENTRO (sin aire). La barra sigue muy doblada.
+- Desde la Parte 6 (`bunker-p6.ts`): `matt` = colchón deformable (`bulge(b, wob)`), en `MAT_ON` contra el filtro; `barrel2` = barril que lo traba (pos. final ≈ 2.2, -1.93); `drawMon` admite `empty` (cámara sin nadie); `flick` = foco que parpadea. Hilos nuevos: ¿la criatura imita voces? (¿la voz del hermano en la Parte 4 también era ella?) ¿Adónde fueron la mujer y la criatura?
 
 ## Correcciones de coherencia (aplicar desde la Parte 6)
 - **Agua:** los 50 L quedaron en el departamento del piso 33. Fuera del edificio el contador de agua tiene que mostrar solo lo que llevan encima (por ejemplo 2 L en las mochilas), no 50 L.
