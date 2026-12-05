@@ -2,8 +2,11 @@
 
 ## Datos fijos
 - Cuenta: Instagram @sobrevivirias.z (Metricool blogId 8008179, zona horaria America/Argentina/Buenos_Aires).
-- Serie actual: **EL BÚNKER** (PISO 33 terminó en su Parte 16). Última parte programada: **EL BÚNKER Parte 6** (= Parte 22 de la cuenta). Carpeta `historia/bunker/parte6/`, escena `engine3d/src/ep/bunker-p6.ts`.
+- Serie actual: **EL BÚNKER** (PISO 33 terminó en su Parte 16). Última parte programada: **EL BÚNKER Parte 7** (= Parte 23 de la cuenta). Carpeta `historia/bunker/parte7/`, escena `engine3d/src/ep/bunker-p7.ts`.
 - Publicación: **1 parte por día a las 12:00 (desde el 17/11; antes 16:00)** (hora de Argentina), en Instagram (Reel) y YouTube (Short).
+
+## Estado al 5/12
+- **BÚNKER Parte 7 (LA MANO) programada para el 5/12 a las 12:00** (IG + YouTube, Metricool id 455293434). Parte 6 publicada el 4/12 (IG: https://www.instagram.com/reel/DgiABuHhvDz/ · YouTube: https://www.youtube.com/shorts/HS3uZMVTwOk). Ganó HUIR POR LA ESCOTILLA (63%, regla de predicción). Elección pendiente: TOMAR SU MANO vs EMPUJARLA Y CORRER. Publicaciones de Metricool en diciembre: 5 (partes 3 a 7). Siguen pendientes la revisión del dueño sobre los porcentajes y el límite de 20/mes.
 
 ## Estado al 4/12
 - **BÚNKER Parte 6 (LA VOZ DEL DUCTO) programada para el 4/12 a las 12:00** (IG + YouTube, Metricool id 453931803). Parte 5 publicada el 3/12 (IG: https://www.instagram.com/reel/DgfcdPHgS4C/ · YouTube: https://www.youtube.com/shorts/cXdNKZudQXk). Ganó TAPAR EL DUCTO (58%, regla de predicción). Elección pendiente: HUIR POR LA ESCOTILLA vs AGUANTAR ADENTRO. Sigue pendiente la revisión del dueño sobre los porcentajes y el límite de 20 publicaciones/mes de Metricool.
@@ -67,6 +70,9 @@
 
 - Parte 6, LA VOZ DEL DUCTO: ganó tapar el ducto (58%). Arrancas el colchón de la litera y lo aprietas contra el filtro (tapa los ojos); empujas un quinto barril de agua para trabarlo. El raspado se detiene. El aire se pone pesado y el foco tiembla. Detrás del colchón, la voz de tu hermano (la misma del parlante): "Soy yo. Ábreme. Tengo frío." Pero tu hermano estaba afuera y la cámara de la escotilla está vacía (ni ella ni la criatura). Algo empuja el colchón (se infla hacia adentro) y el barril se corre. **Elección pendiente:** A) HUIR POR LA ESCOTILLA / B) AGUANTAR ADENTRO (sin aire). La barra sigue muy doblada.
 - Desde la Parte 6 (`bunker-p6.ts`): `matt` = colchón deformable (`bulge(b, wob)`), en `MAT_ON` contra el filtro; `barrel2` = barril que lo traba (pos. final ≈ 2.2, -1.93); `drawMon` admite `empty` (cámara sin nadie); `flick` = foco que parpadea. Hilos nuevos: ¿la criatura imita voces? (¿la voz del hermano en la Parte 4 también era ella?) ¿Adónde fueron la mujer y la criatura?
+
+- Parte 7, LA MANO: ganó huir por la escotilla (63%). El colchón se rasga y asoman garras por el ducto. Corres a la escalera, arrancas la barra doblada y giras el volante; la escotilla cede, entra aire frío y respiras. Arriba, una cara te mira desde el borde: es ella. Sonríe y te tiende la mano: "Tu hermano te espera. Sube conmigo." Abajo, el barril y el colchón caen y la criatura sale del ducto (dentro del búnker); sus ojos amarillos suben por la escalera detrás de ti. **Elección pendiente:** A) TOMAR SU MANO / B) EMPUJARLA Y CORRER. (Estás en lo alto de la escalera, con la escotilla abierta; la barra quedó arrancada.)
+- Desde la Parte 7 (`bunker-p7.ts`): techo con agujero real de la escotilla (`HX, HZ, HR`), tubo `shaft`, cielo gris `sky`, haz de luz `beam`, escotilla que sube y desaparece (`open`), `peek` = ella asomada en el agujero (tarjeta acostada, recortada en el pecho; `drawPeek(expr, arms)`), `claws` (garras que atraviesan el colchón), `beast` (sombra de la criatura detrás de los ojos), luz `cold`. Para la Parte 8 el siguiente escenario puede ser el exterior (superficie): habría que construirlo con piezas existentes. Hilos: ¿la criatura obedece a ella? ¿El hermano está vivo y dónde?
 
 ## Correcciones de coherencia (aplicar desde la Parte 6)
 - **Agua:** los 50 L quedaron en el departamento del piso 33. Fuera del edificio el contador de agua tiene que mostrar solo lo que llevan encima (por ejemplo 2 L en las mochilas), no 50 L.
@@ -134,6 +140,9 @@ Reglas para cada serie nueva:
 | 17 = BÚNKER 1 | 24/11 12:00 (IG + YouTube, Metricool id 440110276) — 3D, serie nueva | 57% esperar |
 | 18 = BÚNKER 2 | 25/11 12:00 (IG + YouTube, Metricool id 441567908) — 3D | 56% trabar el volante |
 | 19 = BÚNKER 3 | 1/12 16:20 (IG + YouTube, Metricool id 449922658); el intento del 26/11 falló (id 442966924) | 57% pedir una prueba |
-| 20 = BÚNKER 4 | 2/12 12:00 (IG + YouTube, Metricool id 450801022) — 3D | (pendiente: ABRIR vs QUEDARTE ABAJO) |
+| 20 = BÚNKER 4 | 2/12 12:00 (IG + YouTube, Metricool id 450801022) — 3D | 66% quedarte abajo |
+| 21 = BÚNKER 5 | 3/12 12:00 (IG + YouTube, Metricool id 452374708) — 3D | 58% tapar el ducto |
+| 22 = BÚNKER 6 | 4/12 12:00 (IG + YouTube, Metricool id 453931803) — 3D | 63% huir por la escotilla |
+| 23 = BÚNKER 7 | 5/12 12:00 (IG + YouTube, Metricool id 455293434) — 3D | (pendiente: TOMAR SU MANO vs EMPUJARLA Y CORRER) |
 
 Nota: las Partes 1 y 2 se subieron a YouTube el 11/11 por la mañana.
