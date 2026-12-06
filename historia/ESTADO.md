@@ -2,8 +2,11 @@
 
 ## Datos fijos
 - Cuenta: Instagram @sobrevivirias.z (Metricool blogId 8008179, zona horaria America/Argentina/Buenos_Aires).
-- Serie actual: **EL BÚNKER** (PISO 33 terminó en su Parte 16). Última parte programada: **EL BÚNKER Parte 7** (= Parte 23 de la cuenta). Carpeta `historia/bunker/parte7/`, escena `engine3d/src/ep/bunker-p7.ts`.
+- Serie actual: **EL BÚNKER** (PISO 33 terminó en su Parte 16). Última parte programada: **EL BÚNKER Parte 8** (= Parte 24 de la cuenta). Carpeta `historia/bunker/parte8/`, escena `engine3d/src/ep/bunker-p8.ts`.
 - Publicación: **1 parte por día a las 12:00 (desde el 17/11; antes 16:00)** (hora de Argentina), en Instagram (Reel) y YouTube (Short).
+
+## Estado al 6/12
+- **BÚNKER Parte 8 (LA SUPERFICIE) programada para el 6/12 a las 12:00** (IG + YouTube, Metricool id 456284488). Parte 7 publicada el 5/12 (IG: https://www.instagram.com/reel/DgkjnWlhUcj/ · YouTube: https://www.youtube.com/shorts/-HwXwWZZ2nk). Ganó EMPUJARLA Y CORRER (61%, regla de predicción). Elección pendiente: CORRER AL TECHO vs ESCONDERTE EN UN AUTO. Publicaciones de Metricool en diciembre: 6.
 
 ## Estado al 5/12
 - **BÚNKER Parte 7 (LA MANO) programada para el 5/12 a las 12:00** (IG + YouTube, Metricool id 455293434). Parte 6 publicada el 4/12 (IG: https://www.instagram.com/reel/DgiABuHhvDz/ · YouTube: https://www.youtube.com/shorts/HS3uZMVTwOk). Ganó HUIR POR LA ESCOTILLA (63%, regla de predicción). Elección pendiente: TOMAR SU MANO vs EMPUJARLA Y CORRER. Publicaciones de Metricool en diciembre: 5 (partes 3 a 7). Siguen pendientes la revisión del dueño sobre los porcentajes y el límite de 20/mes.
@@ -74,6 +77,9 @@
 - Parte 7, LA MANO: ganó huir por la escotilla (63%). El colchón se rasga y asoman garras por el ducto. Corres a la escalera, arrancas la barra doblada y giras el volante; la escotilla cede, entra aire frío y respiras. Arriba, una cara te mira desde el borde: es ella. Sonríe y te tiende la mano: "Tu hermano te espera. Sube conmigo." Abajo, el barril y el colchón caen y la criatura sale del ducto (dentro del búnker); sus ojos amarillos suben por la escalera detrás de ti. **Elección pendiente:** A) TOMAR SU MANO / B) EMPUJARLA Y CORRER. (Estás en lo alto de la escalera, con la escotilla abierta; la barra quedó arrancada.)
 - Desde la Parte 7 (`bunker-p7.ts`): techo con agujero real de la escotilla (`HX, HZ, HR`), tubo `shaft`, cielo gris `sky`, haz de luz `beam`, escotilla que sube y desaparece (`open`), `peek` = ella asomada en el agujero (tarjeta acostada, recortada en el pecho; `drawPeek(expr, arms)`), `claws` (garras que atraviesan el colchón), `beast` (sombra de la criatura detrás de los ojos), luz `cold`. Para la Parte 8 el siguiente escenario puede ser el exterior (superficie): habría que construirlo con piezas existentes. Hilos: ¿la criatura obedece a ella? ¿El hermano está vivo y dónde?
 
+- Parte 8, LA SUPERFICIE: ganó empujarla y correr (61%). Le apartas la mano y saltas fuera; afuera, ciudad gris vacía y en silencio, autos quemados. Ella camina detrás sin apuro. La criatura sale del búnker y se arrodilla ante ella (la obedece); ojos amarillos te siguen. En un techo a lo lejos alguien con **bandana azul** alza la mano (¿tu hermano?). Ella susurra "Te dije que él te esperaba". La criatura salta hacia ti y ella no la detiene. **Elección pendiente:** A) CORRER AL TECHO / B) ESCONDERTE EN UN AUTO.
+- Desde la Parte 8 (`bunker-p8.ts`): set `surf` (calle larga en ruinas: suelo con agujero de la escotilla, aceras, edificios a ambos lados, autos quemados `car()`, postes, edificio de cierre; la cámara mira hacia +z, por eso +x se ve a la izquierda); criatura 3D `crea` + `placeCrea(x,y,z,tx,tz,crouch,tilt)`; luz `out`; el hermano (tarjeta BU) en el techo del edificio izquierdo en (-6.1, 10.8, 25).
+
 ## Correcciones de coherencia (aplicar desde la Parte 6)
 - **Agua:** los 50 L quedaron en el departamento del piso 33. Fuera del edificio el contador de agua tiene que mostrar solo lo que llevan encima (por ejemplo 2 L en las mochilas), no 50 L.
 - **Títulos y textos:** siempre en segunda persona ("Dices la verdad…"), nunca en primera ("Dije…"), igual que la narración.
@@ -143,6 +149,7 @@ Reglas para cada serie nueva:
 | 20 = BÚNKER 4 | 2/12 12:00 (IG + YouTube, Metricool id 450801022) — 3D | 66% quedarte abajo |
 | 21 = BÚNKER 5 | 3/12 12:00 (IG + YouTube, Metricool id 452374708) — 3D | 58% tapar el ducto |
 | 22 = BÚNKER 6 | 4/12 12:00 (IG + YouTube, Metricool id 453931803) — 3D | 63% huir por la escotilla |
-| 23 = BÚNKER 7 | 5/12 12:00 (IG + YouTube, Metricool id 455293434) — 3D | (pendiente: TOMAR SU MANO vs EMPUJARLA Y CORRER) |
+| 23 = BÚNKER 7 | 5/12 12:00 (IG + YouTube, Metricool id 455293434) — 3D | 61% empujarla y correr |
+| 24 = BÚNKER 8 | 6/12 12:00 (IG + YouTube, Metricool id 456284488) — 3D | (pendiente: CORRER AL TECHO vs ESCONDERTE EN UN AUTO) |
 
 Nota: las Partes 1 y 2 se subieron a YouTube el 11/11 por la mañana.
