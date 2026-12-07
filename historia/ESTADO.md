@@ -2,8 +2,11 @@
 
 ## Datos fijos
 - Cuenta: Instagram @sobrevivirias.z (Metricool blogId 8008179, zona horaria America/Argentina/Buenos_Aires).
-- Serie actual: **EL BÚNKER** (PISO 33 terminó en su Parte 16). Última parte programada: **EL BÚNKER Parte 8** (= Parte 24 de la cuenta). Carpeta `historia/bunker/parte8/`, escena `engine3d/src/ep/bunker-p8.ts`.
+- Serie actual: **EL BÚNKER** (PISO 33 terminó en su Parte 16). Última parte programada: **EL BÚNKER Parte 9** (= Parte 25 de la cuenta). Carpeta `historia/bunker/parte9/`, escena `engine3d/src/ep/bunker-p9.ts`.
 - Publicación: **1 parte por día a las 12:00 (desde el 17/11; antes 16:00)** (hora de Argentina), en Instagram (Reel) y YouTube (Short).
+
+## Estado al 7/12
+- **BÚNKER Parte 9 (EL TECHO) programada para el 7/12 a las 12:00** (IG + YouTube, Metricool id 457540402). Parte 8 publicada el 6/12 (IG: https://www.instagram.com/reel/DgnI686pieB/ · YouTube: https://www.youtube.com/shorts/ZDp97BM_2hM). Ganó CORRER AL TECHO (58%, regla de predicción). Elección pendiente: SALTAR DEL TECHO vs QUEDARTE CON ÉL. Publicaciones de Metricool en diciembre: 7.
 
 ## Estado al 6/12
 - **BÚNKER Parte 8 (LA SUPERFICIE) programada para el 6/12 a las 12:00** (IG + YouTube, Metricool id 456284488). Parte 7 publicada el 5/12 (IG: https://www.instagram.com/reel/DgkjnWlhUcj/ · YouTube: https://www.youtube.com/shorts/-HwXwWZZ2nk). Ganó EMPUJARLA Y CORRER (61%, regla de predicción). Elección pendiente: CORRER AL TECHO vs ESCONDERTE EN UN AUTO. Publicaciones de Metricool en diciembre: 6.
@@ -79,6 +82,8 @@
 
 - Parte 8, LA SUPERFICIE: ganó empujarla y correr (61%). Le apartas la mano y saltas fuera; afuera, ciudad gris vacía y en silencio, autos quemados. Ella camina detrás sin apuro. La criatura sale del búnker y se arrodilla ante ella (la obedece); ojos amarillos te siguen. En un techo a lo lejos alguien con **bandana azul** alza la mano (¿tu hermano?). Ella susurra "Te dije que él te esperaba". La criatura salta hacia ti y ella no la detiene. **Elección pendiente:** A) CORRER AL TECHO / B) ESCONDERTE EN UN AUTO.
 - Desde la Parte 8 (`bunker-p8.ts`): set `surf` (calle larga en ruinas: suelo con agujero de la escotilla, aceras, edificios a ambos lados, autos quemados `car()`, postes, edificio de cierre; la cámara mira hacia +z, por eso +x se ve a la izquierda); criatura 3D `crea` + `placeCrea(x,y,z,tx,tz,crouch,tilt)`; luz `out`; el hermano (tarjeta BU) en el techo del edificio izquierdo en (-6.1, 10.8, 25).
+- Parte 9, EL TECHO: ganó correr al techo (58%). Esquivas el salto de la criatura y corres; trepas la escalera de incendios del edificio de la izquierda con la criatura subiendo detrás. En el techo tu hermano (bandana azul) está de espaldas y no responde; la criatura trepa el borde y se queda quieta. Él se da vuelta despacio: ojos amarillos, sonríe y dice con la voz de ella: "Tardaste mucho". **Elección pendiente:** A) SALTAR DEL TECHO / B) QUEDARTE CON ÉL.
+- Desde la Parte 9 (`bunker-p9.ts`): escalera de incendios en el set `surf` (`FEX, FEZ`, techo en `ROOF`=10), ojos amarillos sobre la tarjeta del hermano (`bEyes`), criatura trepando vertical (`placeCrea` con tilt -π/2). Hilos: ¿el hermano está controlado por ella/la criatura? ¿Dónde está ella? La criatura imita voces.
 
 ## Correcciones de coherencia (aplicar desde la Parte 6)
 - **Agua:** los 50 L quedaron en el departamento del piso 33. Fuera del edificio el contador de agua tiene que mostrar solo lo que llevan encima (por ejemplo 2 L en las mochilas), no 50 L.
@@ -150,6 +155,7 @@ Reglas para cada serie nueva:
 | 21 = BÚNKER 5 | 3/12 12:00 (IG + YouTube, Metricool id 452374708) — 3D | 58% tapar el ducto |
 | 22 = BÚNKER 6 | 4/12 12:00 (IG + YouTube, Metricool id 453931803) — 3D | 63% huir por la escotilla |
 | 23 = BÚNKER 7 | 5/12 12:00 (IG + YouTube, Metricool id 455293434) — 3D | 61% empujarla y correr |
-| 24 = BÚNKER 8 | 6/12 12:00 (IG + YouTube, Metricool id 456284488) — 3D | (pendiente: CORRER AL TECHO vs ESCONDERTE EN UN AUTO) |
+| 24 = BÚNKER 8 | 6/12 12:00 (IG + YouTube, Metricool id 456284488) — 3D | 58% correr al techo |
+| 25 = BÚNKER 9 | 7/12 12:00 (IG + YouTube, Metricool id 457540402) — 3D | (pendiente: SALTAR DEL TECHO vs QUEDARTE CON ÉL) |
 
 Nota: las Partes 1 y 2 se subieron a YouTube el 11/11 por la mañana.
