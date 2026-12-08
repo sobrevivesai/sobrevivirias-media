@@ -2,8 +2,12 @@
 
 ## Datos fijos
 - Cuenta: Instagram @sobrevivirias.z (Metricool blogId 8008179, zona horaria America/Argentina/Buenos_Aires).
-- Serie actual: **EL BÚNKER** (PISO 33 terminó en su Parte 16). Última parte programada: **EL BÚNKER Parte 9** (= Parte 25 de la cuenta). Carpeta `historia/bunker/parte9/`, escena `engine3d/src/ep/bunker-p9.ts`.
+- Serie actual: **EL BÚNKER** (PISO 33 terminó en su Parte 16). Última parte programada: **EL BÚNKER Parte 10** (= Parte 26 de la cuenta). Carpeta `historia/bunker/parte10/`, escena `engine3d/src/ep/bunker-p10.ts`.
 - Publicación: **1 parte por día a las 12:00 (desde el 17/11; antes 16:00)** (hora de Argentina), en Instagram (Reel) y YouTube (Short).
+
+## Estado al 8/12
+- **BÚNKER Parte 10 (EL SALTO) programada para el 8/12 a las 12:00** (IG + YouTube, Metricool id 459135191). Parte 9 publicada el 7/12 (IG: https://www.instagram.com/reel/Dgp3z76B2gQ/ · YouTube: https://www.youtube.com/shorts/sPXmHquW2Ic). Elección pendiente: DARLE TU LLAVE vs HUIR SOLO. Publicaciones de Metricool en diciembre: 8.
+- La historia siguió con SALTAR DEL TECHO (estimación de la regla de predicción: 71%; **no es un conteo de votos**). **En esta parte NO se anunció ningún porcentaje ni votación** (`votos: []`, frase 2 sin cifras, el texto no promete que "la mayoría decide"): los Reels de las Partes 3 a 7 tenían entre 0 y 3 comentarios, así que las cifras anunciadas antes no salían de votos reales. Para las próximas partes: anunciar cifras solo si salen de comentarios A/B contados.
 
 ## Estado al 7/12
 - **BÚNKER Parte 9 (EL TECHO) programada para el 7/12 a las 12:00** (IG + YouTube, Metricool id 457540402). Parte 8 publicada el 6/12 (IG: https://www.instagram.com/reel/DgnI686pieB/ · YouTube: https://www.youtube.com/shorts/ZDp97BM_2hM). Ganó CORRER AL TECHO (58%, regla de predicción). Elección pendiente: SALTAR DEL TECHO vs QUEDARTE CON ÉL. Publicaciones de Metricool en diciembre: 7.
@@ -84,6 +88,9 @@
 - Desde la Parte 8 (`bunker-p8.ts`): set `surf` (calle larga en ruinas: suelo con agujero de la escotilla, aceras, edificios a ambos lados, autos quemados `car()`, postes, edificio de cierre; la cámara mira hacia +z, por eso +x se ve a la izquierda); criatura 3D `crea` + `placeCrea(x,y,z,tx,tz,crouch,tilt)`; luz `out`; el hermano (tarjeta BU) en el techo del edificio izquierdo en (-6.1, 10.8, 25).
 - Parte 9, EL TECHO: ganó correr al techo (58%). Esquivas el salto de la criatura y corres; trepas la escalera de incendios del edificio de la izquierda con la criatura subiendo detrás. En el techo tu hermano (bandana azul) está de espaldas y no responde; la criatura trepa el borde y se queda quieta. Él se da vuelta despacio: ojos amarillos, sonríe y dice con la voz de ella: "Tardaste mucho". **Elección pendiente:** A) SALTAR DEL TECHO / B) QUEDARTE CON ÉL.
 - Desde la Parte 9 (`bunker-p9.ts`): escalera de incendios en el set `surf` (`FEX, FEZ`, techo en `ROOF`=10), ojos amarillos sobre la tarjeta del hermano (`bEyes`), criatura trepando vertical (`placeCrea` con tilt -π/2). Hilos: ¿el hermano está controlado por ella/la criatura? ¿Dónde está ella? La criatura imita voces.
+
+- Parte 10, EL SALTO: saltas del techo hacia la escalera de incendios, fallas y una mano te atrapa en el aire; te sube al descanso de hierro. Es otro "hermano" (bandana azul) sin ojos amarillos. Arriba, el de ojos amarillos se asoma con la criatura y sonríe. El de abajo: "Yo soy el de verdad. Dame tu llave antes de que ella llegue". **Elección pendiente:** A) DARLE TU LLAVE / B) HUIR SOLO.
+- Desde la Parte 10 (`bunker-p10.ts`): barandas de barrotes en la escalera de incendios y escalera corrida a un costado; `DECK` = descanso a 6,66 m; `setArm(a, b)` = brazo que une a dos personajes; `sKey` = tu llave en la superficie. Hilos: ¿cuál es el hermano real? ¿Para qué quiere la llave (ella ya tiene una igual)? ¿Dónde está ella?
 
 ## Correcciones de coherencia (aplicar desde la Parte 6)
 - **Agua:** los 50 L quedaron en el departamento del piso 33. Fuera del edificio el contador de agua tiene que mostrar solo lo que llevan encima (por ejemplo 2 L en las mochilas), no 50 L.
