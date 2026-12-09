@@ -2,8 +2,11 @@
 
 ## Datos fijos
 - Cuenta: Instagram @sobrevivirias.z (Metricool blogId 8008179, zona horaria America/Argentina/Buenos_Aires).
-- Serie actual: **EL BÚNKER** (PISO 33 terminó en su Parte 16). Última parte programada: **EL BÚNKER Parte 10** (= Parte 26 de la cuenta). Carpeta `historia/bunker/parte10/`, escena `engine3d/src/ep/bunker-p10.ts`.
+- Serie actual: **EL BÚNKER** (PISO 33 terminó en su Parte 16). Última parte programada: **EL BÚNKER Parte 11** (= Parte 27 de la cuenta). Carpeta `historia/bunker/parte11/`, escena `engine3d/src/ep/bunker-p11.ts`.
 - Publicación: **1 parte por día a las 12:00 (desde el 17/11; antes 16:00)** (hora de Argentina), en Instagram (Reel) y YouTube (Short).
+
+## Estado al 9/12
+- **BÚNKER Parte 11 (LA LLAVE) programada para el 9/12 a las 12:00** (IG + YouTube, Metricool id 460642463). Parte 10 publicada el 8/12 (IG: https://www.instagram.com/reel/DgsSi0igymt/ · YouTube: https://www.youtube.com/shorts/Efd8LivW_NA). Siguió HUIR SOLO (estimación de la regla de predicción: 57%; **no es un conteo de votos**; en el video no se anunció cifra: `votos: []`). Elección pendiente: ARREBATARLE LA LLAVE vs VOLVER AL BÚNKER. Publicaciones de Metricool en diciembre: 9.
 
 ## Estado al 8/12
 - **BÚNKER Parte 10 (EL SALTO) programada para el 8/12 a las 12:00** (IG + YouTube, Metricool id 459135191). Parte 9 publicada el 7/12 (IG: https://www.instagram.com/reel/Dgp3z76B2gQ/ · YouTube: https://www.youtube.com/shorts/sPXmHquW2Ic). Elección pendiente: DARLE TU LLAVE vs HUIR SOLO. Publicaciones de Metricool en diciembre: 8.
@@ -92,6 +95,9 @@
 - Parte 10, EL SALTO: saltas del techo hacia la escalera de incendios, fallas y una mano te atrapa en el aire; te sube al descanso de hierro. Es otro "hermano" (bandana azul) sin ojos amarillos. Arriba, el de ojos amarillos se asoma con la criatura y sonríe. El de abajo: "Yo soy el de verdad. Dame tu llave antes de que ella llegue". **Elección pendiente:** A) DARLE TU LLAVE / B) HUIR SOLO.
 - Desde la Parte 10 (`bunker-p10.ts`): barandas de barrotes en la escalera de incendios y escalera corrida a un costado; `DECK` = descanso a 6,66 m; `setArm(a, b)` = brazo que une a dos personajes; `sKey` = tu llave en la superficie. Hilos: ¿cuál es el hermano real? ¿Para qué quiere la llave (ella ya tiene una igual)? ¿Dónde está ella?
 
+- Parte 11, LA LLAVE: siguió huir solo (57%, predicción). Sueltas la mano del hermano sin ojos amarillos y bajas por la escalera de incendios; él grita "¡Sin mí no sales vivo!"; la criatura salta al descanso y te persigue. En la calle, ella te espera al pie de la escalera. Te palpas el bolsillo: tu llave ya no está; ella la alza y dice "Buen trabajo". Detrás baja despacio el hermano sin ojos amarillos (¿te la sacó él y trabaja con ella?). **Elección pendiente:** A) ARREBATARLE LA LLAVE / B) VOLVER AL BÚNKER (la escotilla abierta está en la calle, a ~22 m).
+- Desde la Parte 11 (`bunker-p11.ts`): `ella()` (card ELLA en `surf`), `dpos/tuD` = bajada por la escalera, `showKey` = llave grande flotante. Hilos: ¿el hermano "real" es cómplice de ella? ¿Qué abre la llave?
+
 ## Correcciones de coherencia (aplicar desde la Parte 6)
 - **Agua:** los 50 L quedaron en el departamento del piso 33. Fuera del edificio el contador de agua tiene que mostrar solo lo que llevan encima (por ejemplo 2 L en las mochilas), no 50 L.
 - **Títulos y textos:** siempre en segunda persona ("Dices la verdad…"), nunca en primera ("Dije…"), igual que la narración.
@@ -163,6 +169,8 @@ Reglas para cada serie nueva:
 | 22 = BÚNKER 6 | 4/12 12:00 (IG + YouTube, Metricool id 453931803) — 3D | 63% huir por la escotilla |
 | 23 = BÚNKER 7 | 5/12 12:00 (IG + YouTube, Metricool id 455293434) — 3D | 61% empujarla y correr |
 | 24 = BÚNKER 8 | 6/12 12:00 (IG + YouTube, Metricool id 456284488) — 3D | 58% correr al techo |
-| 25 = BÚNKER 9 | 7/12 12:00 (IG + YouTube, Metricool id 457540402) — 3D | (pendiente: SALTAR DEL TECHO vs QUEDARTE CON ÉL) |
+| 25 = BÚNKER 9 | 7/12 12:00 (IG + YouTube, Metricool id 457540402) — 3D | 71% saltar del techo (predicción) |
+| 26 = BÚNKER 10 | 8/12 12:00 (IG + YouTube, Metricool id 459135191) — 3D | 57% huir solo (predicción) |
+| 27 = BÚNKER 11 | 9/12 12:00 (IG + YouTube, Metricool id 460642463) — 3D | (pendiente: ARREBATARLE LA LLAVE vs VOLVER AL BÚNKER) |
 
 Nota: las Partes 1 y 2 se subieron a YouTube el 11/11 por la mañana.
