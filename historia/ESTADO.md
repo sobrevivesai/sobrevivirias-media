@@ -2,8 +2,11 @@
 
 ## Datos fijos
 - Cuenta: Instagram @sobrevivirias.z (Metricool blogId 8008179, zona horaria America/Argentina/Buenos_Aires).
-- Serie actual: **EL BÚNKER** (PISO 33 terminó en su Parte 16). Última parte programada: **EL BÚNKER Parte 11** (= Parte 27 de la cuenta). Carpeta `historia/bunker/parte11/`, escena `engine3d/src/ep/bunker-p11.ts`.
+- Serie actual: **EL BÚNKER** (PISO 33 terminó en su Parte 16). Última parte programada: **EL BÚNKER Parte 12** (= Parte 28 de la cuenta). Carpeta `historia/bunker/parte12/`, escena `engine3d/src/ep/bunker-p12.ts`.
 - Publicación: **1 parte por día a las 12:00 (desde el 17/11; antes 16:00)** (hora de Argentina), en Instagram (Reel) y YouTube (Short).
+
+## Estado al 10/12
+- **BÚNKER Parte 12 (EL ARREBATO) programada para el 10/12 a las 12:00** (IG + YouTube, Metricool id 462210331). Parte 11 publicada el 9/12 (IG: https://www.instagram.com/reel/Dgu3a-hBWXy/ · YouTube: https://www.youtube.com/shorts/UOKRrapjCgQ). Siguió ARREBATARLE LA LLAVE (estimación de la regla de predicción: 54%; **no es un conteo de votos**; en el video no se anunció cifra: `votos: []`). Elección pendiente: CORRER AL BÚNKER vs TIRAR LA LLAVE. Publicaciones de Metricool en diciembre: 10.
 
 ## Estado al 9/12
 - **BÚNKER Parte 11 (LA LLAVE) programada para el 9/12 a las 12:00** (IG + YouTube, Metricool id 460642463). Parte 10 publicada el 8/12 (IG: https://www.instagram.com/reel/DgsSi0igymt/ · YouTube: https://www.youtube.com/shorts/Efd8LivW_NA). Siguió HUIR SOLO (estimación de la regla de predicción: 57%; **no es un conteo de votos**; en el video no se anunció cifra: `votos: []`). Elección pendiente: ARREBATARLE LA LLAVE vs VOLVER AL BÚNKER. Publicaciones de Metricool en diciembre: 9.
@@ -97,6 +100,9 @@
 
 - Parte 11, LA LLAVE: siguió huir solo (57%, predicción). Sueltas la mano del hermano sin ojos amarillos y bajas por la escalera de incendios; él grita "¡Sin mí no sales vivo!"; la criatura salta al descanso y te persigue. En la calle, ella te espera al pie de la escalera. Te palpas el bolsillo: tu llave ya no está; ella la alza y dice "Buen trabajo". Detrás baja despacio el hermano sin ojos amarillos (¿te la sacó él y trabaja con ella?). **Elección pendiente:** A) ARREBATARLE LA LLAVE / B) VOLVER AL BÚNKER (la escotilla abierta está en la calle, a ~22 m).
 - Desde la Parte 11 (`bunker-p11.ts`): `ella()` (card ELLA en `surf`), `dpos/tuD` = bajada por la escalera, `showKey` = llave grande flotante. Hilos: ¿el hermano "real" es cómplice de ella? ¿Qué abre la llave?
+
+- Parte 12, EL ARREBATO: siguió arrebatarle la llave (54%, predicción). Te lanzas contra ella; no se mueve y sonríe; tus dedos casi rozan la llave y ella la lanza sobre tu cabeza: el hermano sin ojos amarillos la atrapa. Abre la mano, ella grita "¡Tráemela, ya!"; él la mira a ella, luego a ti. La criatura baja la escalera de incendios. Él te lanza la llave y susurra "Corre". **Elección pendiente:** A) CORRER AL BÚNKER (a ~20 m) / B) TIRAR LA LLAVE lejos. Tienes la llave; la criatura ruge cerca.
+- Desde la Parte 12 (`bunker-p12.ts`): `keyAt()` anima la llave (en mano de ella → vuelo → hermano → vuelo → tú). Hilos: ¿el hermano "real" te ayuda? ¿Qué abre la llave?
 
 ## Correcciones de coherencia (aplicar desde la Parte 6)
 - **Agua:** los 50 L quedaron en el departamento del piso 33. Fuera del edificio el contador de agua tiene que mostrar solo lo que llevan encima (por ejemplo 2 L en las mochilas), no 50 L.
