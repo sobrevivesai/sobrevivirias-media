@@ -33,8 +33,19 @@ Crear `historia/<serie>/parteN+1/` con:
 - Variar planos (general, dos personajes, inserto de objeto, reacción). Cámara siempre en movimiento suave. Personajes con `idle`/parpadeo, nunca congelados.
 - Encuadre vertical angosto: a 4 m solo entran ±0,8 m de ancho. Nada a menos de 1 m de la cámara tapando caras. Texto en escena legible (no espejado).
 
+## 4b. Reglas de coherencia física (obligatorias; las controla `engine3d/qa.mjs`)
+- **Nada se atraviesa.** Ningún objeto 3D puede cruzar a un personaje, y ningún personaje puede quedar metido en una pared, mueble, tanque o reja. Dejar al menos 0,5 m entre un personaje y cualquier pared o mueble (salvo que lo esté tocando a propósito, por ejemplo atado a un poste: en ese caso marcar ese objeto con `mesh.userData.qaIgnore = true` y anotarlo en ESTADO.md).
+- **Personajes separados:** al menos 0,6 m entre personajes y nunca uno tapando a otro en pantalla. Si están en fila, escalonarlos en profundidad y en ancho para que se vean los dos.
+- **Objetos en la mano:** lo que un personaje sostiene (llave, linterna, arma, cuaderno) se dibuja dentro de su tarjeta (con `Pen`, como la jeringa de `toon33.ts`) o se coloca exactamente en su mano. Nunca un objeto flotando al lado del cuerpo.
+- **Cámara:** a 1 m o más de cualquier personaje, nunca dentro de objetos o paredes, y sin objetos a menos de 1 m tapando el plano. Nada de primeros planos borrosos gigantes.
+- **Continuidad:** definir UNA vez por escena las posiciones fijas de personajes y muebles (constantes) y reutilizarlas en todos los planos de ese lugar. Si alguien se mueve, que se vea el movimiento.
+- **Apoyo:** los personajes pisan el suelo o una superficie real (salvo cuando saltan o caen).
+- **Tamaños creíbles:** puertas ~2,1 m, escaleras con peldaños cada 0,3 m, personajes de ~1,9 m (escala 1); criaturas grandes como mucho escala 1,5.
+- La escena debe exponer `(window as any).__qa = { scene, cam, cards, SETS }` y respetar `__noRender` (copiar ese bloque de la escena anterior).
+
 ## 5. Control de calidad y render
-- Hoja de cuadros: `bash engine3d/make.sh historia/<serie>/parteN+1 src/ep/<serie>-pN+1.ts stills` (~30 s). Mirar `stills/sheet.jpg` y corregir encuadres, personajes cortados, incoherencias. Repetir hasta que esté bien.
+- Hoja de cuadros: `bash engine3d/make.sh historia/<serie>/parteN+1 src/ep/<serie>-pN+1.ts stills` (~40 s). Genera `stills/sheet.jpg` y corre el **control automático `qa.mjs`** (revisa todos los cuadros sin renderizar, ~10 s): personajes encimados o tapados, objetos que atraviesan personajes, personajes dentro de paredes/muebles, cámara dentro de objetos o pegada a un personaje, cabezas cortadas, personajes flotando.
+- **Corregir TODOS los ERROR** (mover personajes, objetos o cámara) y revisar los AVISO mirando la hoja. Repetir hasta que el QA dé 0 errores. El render completo se niega a arrancar si hay errores (solo se puede forzar con `QA_OK=1` cuando el contacto es intencional, está marcado con `qaIgnore` y anotado).
 - Render completo en segundo plano (≈ 50 min, 810×1440 escalado a 1080×1920): `bash engine3d/make.sh historia/<serie>/parteN+1 src/ep/<serie>-pN+1.ts full`. Si se corta, volver a correrlo: retoma los cuadros que faltan.
 - El cuadro 0 tiene que mostrar el impacto ya ocurriendo (no el momento previo): usar `gancho_ancla` con el ancla del impacto y `gancho_desfase` ~0,3.
 - La insignia "SERIE · PARTE N" solo aparece en la portada (mientras suena el gancho).
@@ -45,7 +56,7 @@ Crear `historia/<serie>/parteN+1/` con:
 - **Reutilizar todo lo posible:** copiar la escena de la parte anterior y cambiar solo los planos, posiciones y textos. Mientras la historia siga en un lugar ya construido (`ext`, `lab`, `cor`, `cage`…), NO construir escenarios nuevos. Si hace falta uno, armarlo con piezas existentes (`room`, `bench`, `box`, `cyl`, texturas `ctex` ya hechas) y sumarlo a la misma escena para que lo reutilicen las partes siguientes.
 - Personajes: usar siempre `castdefs.ts` (no redibujar). Si aparece un personaje nuevo, agregarlo ahí una sola vez.
 - No releer archivos completos que ya leíste. Para editar, usar reemplazos puntuales en vez de reescribir el archivo entero.
-- Hoja de cuadros: **como máximo 2 rondas** (una para ver y otra después de corregir). No mirar cuadros sueltos uno por uno.
+- Hoja de cuadros: idealmente 2 rondas; si el QA sigue con errores, seguir corrigiendo hasta 0 errores (el QA es rápido y no gasta render). No mirar cuadros sueltos uno por uno.
 - Render: lanzarlo en segundo plano y controlar con esperas largas (cada ~10 min), sin leer el log entero.
 - Verificación final: una sola hoja de 8–16 cuadros del video terminado.
 

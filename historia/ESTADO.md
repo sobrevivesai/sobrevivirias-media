@@ -143,8 +143,10 @@
 ## Plan de cierre
 (Actualización: vamos por la Parte 14; cerrar en la 15 o 16 (Siete, el patio, el cuaderno con la fórmula, el piloto y las huellas); antes: vamos por la Parte 13; cerrar en la 14 o 15: destino de Ibarra, despertar de Lucía, escapar, piloto y huellas.) Antes: Vamos por la Parte 11 de unas 12–14. Parte 12: resolver la elección (Lucía o salida) y qué es la criatura; rescatar a Lucía de Ibarra y la verdad de su "cura"; Parte 13/14: rescatar a Lucía de Ibarra y la verdad de su "cura"; Parte 13 (o 14): cierre fuerte (escape del laboratorio con Lucía, vuelta al helicóptero/piloto, resolver las huellas). Al día siguiente del final, arrancar serie nueva.
 
-## Cuando la historia termine
-Cuando PISO 33 se acerque a su fin (unas 12 a 16 partes en total), prepará un cierre fuerte en 1 o 2 partes y arrancá una serie nueva al día siguiente. La cuenta es genérica: cada serie tiene su propio nombre, portada y carpeta `historia/<serie>/`.
+## Largo de las series (desde el 12/12, regla del dueño)
+- **Cada serie tiene de 4 a 7 episodios como máximo.** Planificar el arco completo al crear la Parte 1 (escribir aquí el plan: qué pasa en cada parte y en cuál termina) y respetarlo.
+- El final es un episodio con cierre fuerte (se resuelven los hilos principales) que termina con la votación de la serie siguiente (A/B entre dos ideas). Al día siguiente arranca la serie ganadora en su Parte 1.
+- **EL BÚNKER ya pasó el límite (va por la Parte 14): la Parte 15 es el FINAL.** Cerrar ahí todos los hilos principales y terminar con la votación de serie nueva.
 
 Ideas para próximas series (elegí la más atrapante y variá el tipo de escenario):
 - **EL BÚNKER:** encerrado bajo tierra con aire, comida y energía contados; alguien golpea la escotilla.
@@ -155,9 +157,9 @@ Ideas para próximas series (elegí la más atrapante y variá el tipo de escena
 
 Reglas para cada serie nueva:
 - Protagonista propio y reconocible (nada copiado de otros creadores), con los mismos personajes de palitos y el mismo estilo de dibujo.
-- Mismo formato: segunda persona, 50–65 s, ficha con un dato real de supervivencia, contadores, elección A/B al final, portada "<SERIE> · PARTE N".
+- Mismo formato que la serie actual (cartoon 3D de `engine3d/`, gancho, contexto, 35–45 s, elección A/B al final, insignia "<SERIE> · PARTE N" solo en la portada). Entre 4 y 7 episodios.
 - La primera parte presenta el escenario con un gancho fuerte; los recursos y las reglas del lugar se explican con datos reales.
-- Coherencia total entre narración, escenarios y contadores. Escenarios nuevos se agregan en engine/beanie.py con el mismo estilo.
+- Coherencia total entre narración, escenarios y contadores. Escenarios nuevos se construyen en la escena 3D con el mismo estilo y pasan el control `qa.mjs`.
 - Actualizar este archivo: serie actual, personajes, estado e hilos abiertos.
 
 ## Registro de publicaciones

@@ -334,6 +334,7 @@ class Card {
 const q = (x: number, k = 40) => Math.round(x * k) / k;
 const front = (c: Card, o: Outfit, op: FrontOpts, tag: string) => c.draw(tag + JSON.stringify(op, (_k, v) => typeof v === "number" ? q(v) : v), (p) => bodyFront(p, o, op));
 const cards = Array.from({ length: 4 }, () => new Card());
+(window as any).__qa = { scene, cam, cards, SETS };  // para engine3d/qa.mjs (control de choques y encuadres)
 
 // ---------- light presets ----------
 type Lt = { lit: number[]; shade: number[]; lift: number[]; tint: number[]; bg: string; fog: string; near: number; far: number; sun: number[] };
@@ -503,7 +504,7 @@ const KN = [TIM.giras + 0.8, TIM.golpes, TIM.golpes + 0.36, TIM.golpes + 0.72, T
   cam.fov = K.fov ?? 40; if (hook) cam.fov *= 0.94 - 0.08 * sst(tr / S[1]); cam.updateProjectionMatrix(); cam.updateMatrixWorld();
   cards.forEach((c) => { if (c.mesh.visible && !(c === cBR && set === "bunk")) c.mesh.rotation.y = Math.atan2(cam.position.x - c.mesh.position.x, cam.position.z - c.mesh.position.z); });
   lens.focus = cam.position.distanceTo(V(o.x + L.x, L.y, o.z + L.z)); lens.cInf = (K.dof ?? 0) * (H / 1920); lp1.enabled = lp2.enabled = !!K.dof;
-  composer.render();
+  if (!(window as any).__noRender) composer.render();
   return true;
 };
 
