@@ -2,8 +2,11 @@
 
 ## Datos fijos
 - Cuenta: Instagram @sobrevivirias.z (Metricool blogId 8008179, zona horaria America/Argentina/Buenos_Aires).
-- Serie actual: **EL BÚNKER** (PISO 33 terminó en su Parte 16). Última parte programada: **EL BÚNKER Parte 13** (= Parte 29 de la cuenta). Carpeta `historia/bunker/parte13/`, escena `engine3d/src/ep/bunker-p13.ts`.
+- Serie actual: **EL BÚNKER** (PISO 33 terminó en su Parte 16). Última parte programada: **EL BÚNKER Parte 14** (= Parte 30 de la cuenta). Carpeta `historia/bunker/parte14/`, escena `engine3d/src/ep/bunker-p14.ts`.
 - Publicación: **1 parte por día a las 12:00 (desde el 17/11; antes 16:00)** (hora de Argentina), en Instagram (Reel) y YouTube (Short).
+
+## Estado al 12/12
+- **BÚNKER Parte 14 (LA PUERTA) programada para el 12/12 a las 12:00** (IG + YouTube, Metricool id 465063274). Parte 13 publicada el 11/12 (IG: https://www.instagram.com/reel/Dg0Ah5QJvsN/ · YouTube: https://www.youtube.com/shorts/z_r9b6ErlTk). Siguió BAJAR Y CERRAR (estimación de la regla de predicción: 54%; **no es un conteo de votos**: los Reels de las Partes 10 a 13 tienen 0 comentarios en Metricool; en el video no se anunció cifra: `votos: []`). Elección pendiente: DESATARLO vs CERRAR CON LLAVE. Publicaciones de Metricool en diciembre: 12 (con el límite de 20/mes anotado antes, alcanzaría hasta el 20/12).
 
 ## Estado al 11/12
 - **BÚNKER Parte 13 (VEINTE METROS) programada para el 11/12 a las 12:00** (IG + YouTube, Metricool id 463748548). Parte 12 publicada el 10/12 (IG: https://www.instagram.com/reel/Dgxb8oIBheJ/ · YouTube: https://www.youtube.com/shorts/wXxCa7tD6I8). Siguió CORRER AL BÚNKER (estimación de la regla de predicción: 56%; **no es un conteo de votos**; en el video no se anunció cifra: `votos: []`). Elección pendiente: BAJAR Y CERRAR vs VOLVER POR ÉL. Publicaciones de Metricool en diciembre: 11.
@@ -110,6 +113,9 @@
 - Parte 13, VEINTE METROS: siguió correr al búnker (56%, predicción). Corres con la llave hacia la escotilla abierta (20 m); el hermano sin ojos amarillos corre a tu lado sin mirarte; ella camina despacio detrás, sonriendo. A 10 m la criatura salta sobre ti y el hermano se interpone en el aire; ruedan por el asfalto y él grita "¡Baja, cierra la escotilla!". Llegas al agujero y pones el pie en el peldaño; ella llega y tiende la mano: "¡La llave, ahora!"; el hermano grita desde el suelo "¡No se la des!". **Elección pendiente:** A) BAJAR Y CERRAR la escotilla (el hermano queda afuera) / B) VOLVER POR ÉL.
 - Desde la Parte 13 (`bunker-p13.ts`): en `surf` se quitaron los autos cercanos a la acción (solo quedan en z=11, 18 y 26); trayectorias de carrera en función del tiempo (`tuX/tuZ`, `broX/broZ`, `ellaX/ellaZ`), `creaAt()` con salto sobre el hermano. Hilos: ¿por qué el hermano protege tu llave? ¿qué abre la llave? ¿ella obedece a la criatura?
 
+- Parte 14, LA PUERTA: siguió bajar y cerrar (54%, predicción). Bajas, tiras de la tapa y sellas la escotilla; arriba tu hermano grita y luego silencio. El filtro sigue roto. En CAM 1 ella sonríe con el hermano de pie detrás. Tres golpes vienen de la pared: corres los barriles y aparece una puerta de hierro; tu llave la abre. Adentro, con luz, hay alguien atado a un tubo, con tu bandana azul: "El de arriba no soy yo". **Elección pendiente:** A) DESATARLO / B) CERRAR CON LLAVE.
+- Desde la Parte 14 (`bunker-p14.ts`): puerta secreta `door` (x=-1.75, pared del fondo, detrás de los barriles `barrels`, que ya quedaron corridos a la derecha), cuarto `inner` con tubo y sogas; `drawMon` admite `bro` (hermano detrás de ella). Hilos: ¿quién es el de arriba? ¿cuánto aire queda? ¿quién construyó el cuarto y por qué tu llave lo abre? La historia ya permite cerrar en la Parte 15 o 16.
+
 ## Correcciones de coherencia (aplicar desde la Parte 6)
 - **Agua:** los 50 L quedaron en el departamento del piso 33. Fuera del edificio el contador de agua tiene que mostrar solo lo que llevan encima (por ejemplo 2 L en las mochilas), no 50 L.
 - **Títulos y textos:** siempre en segunda persona ("Dices la verdad…"), nunca en primera ("Dije…"), igual que la narración.
@@ -185,6 +191,7 @@ Reglas para cada serie nueva:
 | 26 = BÚNKER 10 | 8/12 12:00 (IG + YouTube, Metricool id 459135191) — 3D | 57% huir solo (predicción) |
 | 27 = BÚNKER 11 | 9/12 12:00 (IG + YouTube, Metricool id 460642463) — 3D | (pendiente: ARREBATARLE LA LLAVE vs VOLVER AL BÚNKER) |
 | 28 = BÚNKER 12 | 10/12 12:00 (IG + YouTube, Metricool id 462210331) — 3D | 56% correr al búnker (predicción) |
-| 29 = BÚNKER 13 | 11/12 12:00 (IG + YouTube, Metricool id 463748548) — 3D | (pendiente: BAJAR Y CERRAR vs VOLVER POR ÉL) |
+| 29 = BÚNKER 13 | 11/12 12:00 (IG + YouTube, Metricool id 463748548) — 3D | 54% bajar y cerrar (predicción) |
+| 30 = BÚNKER 14 | 12/12 12:00 (IG + YouTube, Metricool id 465063274) — 3D | (pendiente: DESATARLO vs CERRAR CON LLAVE) |
 
 Nota: las Partes 1 y 2 se subieron a YouTube el 11/11 por la mañana.
