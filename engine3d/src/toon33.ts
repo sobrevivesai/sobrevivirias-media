@@ -441,7 +441,7 @@ export type FrontOpts = {
   prop?: Prop; tilt?: number; headTilt?: number; wave?: number;
   /** canvas angle the key light comes FROM (painted crescent + thick outline side) */
   light?: number; facing?: -1 | 0 | 1; seed?: number;
-  back?: boolean; arms?: "reach" | "up" | "point" | "hold" | "syringe" | "cover" | "hip" | "mic"; armK?: number;
+  back?: boolean; arms?: "reach" | "up" | "point" | "hold" | "syringe" | "cover" | "hip" | "mic" | "key"; armK?: number;
 };
 
 const footStroke = (p: Pen, a: P2, b: P2, w: number, col: string) => {
@@ -547,7 +547,7 @@ export const bodyFront = (p: Pen, o: Outfit, opts: FrontOpts) => {
     if (opts.arms === "cover") for (const s of [-1, 1]) mk(s, [x(s, 1.1, 8), S(s)[1] + 0.3 * HH], [x(s, 0.3, 0), chin - 0.12 * HH], true);
     if (opts.arms === "point") { arms.push({ pts: hg(-1), front: false }); mk(1, [x(1, 1.1, 22), S(1)[1] - 0.04 * HH], [x(1, 1.1, 50), S(1)[1] - 0.1 * HH]); }
     if (opts.arms === "hold") { arms.push({ pts: hg(1), front: false }); mk(-1, [x(-1, 0.2, 0), S(-1)[1] + 0.5 * HH], [x(1, 0.95, 4), chin + 0.86 * HH], true); }
-    if (opts.arms === "syringe" || opts.arms === "mic") { arms.push({ pts: hg(-1), front: false }); mk(1, [x(1, 1.12, 16), S(1)[1] + 0.2 * HH], [x(1, 1.15, 30), S(1)[1] - 0.12 * HH], true); }
+    if (opts.arms === "syringe" || opts.arms === "mic" || opts.arms === "key") { arms.push({ pts: hg(-1), front: false }); mk(1, [x(1, 1.12, 16), S(1)[1] + 0.2 * HH], [x(1, 1.15, 30), S(1)[1] - 0.12 * HH], true); }
     if (opts.arms === "hip") for (const s of [-1, 1]) mk(s, [x(s, 1.25, 18), S(s)[1] + 0.35 * HH], [x(s, 0.95, 2), torsoBot - 0.35 * HH]);
   }
   const drawArm = (a: Arm) => { p.stroke(curve(a.pts[0], a.pts[1], a.pts[2]), 5.2 * u, armCol); p.dot(a.pts[2][0], a.pts[2][1], 5.5 * u); };
@@ -617,6 +617,9 @@ export const bodyFront = (p: Pen, o: Outfit, opts: FrontOpts) => {
     if (opts.arms === "syringe") { p.poly([[hx - 4 * u, hy - 46 * u], [hx + 4 * u, hy - 46 * u], [hx + 4 * u, hy - 6 * u], [hx - 4 * u, hy - 6 * u]], "#e6f4ff", 1.6 * u); p.poly([[hx - 3 * u, hy - 30 * u], [hx + 3 * u, hy - 30 * u], [hx + 3 * u, hy - 8 * u], [hx - 3 * u, hy - 8 * u]], "#7fd0e8", 0); p.stroke([[hx, hy - 46 * u], [hx, hy - 62 * u]], 1.4 * u); p.stroke([[hx, hy - 6 * u], [hx, hy + 8 * u]], 3 * u); }
     else { p.stroke([[hx, hy], [hx - 4 * u, hy - 26 * u]], 3.5 * u, "#3a3d47"); p.ell(hx - 5 * u, hy - 32 * u, 8 * u, 9 * u, "#555b66", 2 * u); }
     p.dot(hx, hy, 5.5 * u); }
+  if (opts.arms === "key") { const [hx, hy] = arms[1].pts[2]; const G2 = "#f0c545";
+    for (const [c, w] of [[INK, 11], [G2, 6]] as [string, number][]) { p.stroke([[hx, hy - 4 * u], [hx, hy - 40 * u]], w * u, c); p.stroke([[hx, hy - 36 * u], [hx + 13 * u, hy - 36 * u]], w * u, c); p.stroke([[hx, hy - 26 * u], [hx + 11 * u, hy - 26 * u]], w * u, c); }
+    p.ell(hx, hy + 4 * u, 11 * u, 11 * u, G2, 2.6 * u); p.dot(hx, hy, 5.5 * u); }
   if (o.bitten) { const ra = arms.find((a) => a.pts[0][0] > tcx) ?? arms[arms.length - 1]; const m = lerp2(ra.pts[1], ra.pts[2], 0.35); p.ell(m[0], m[1], 7 * u, 5 * u, "#f4f1ea", 1.5 * u); p.dot(m[0] - 2 * u, m[1], 1.6 * u, "#c0353a"); p.dot(m[0] + 2.5 * u, m[1] + u, 1.6 * u, "#c0353a"); }
   if (prop === "shako") { // carried by the left hand
     const [hx, hy] = arms[0].pts[2];

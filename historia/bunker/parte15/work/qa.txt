@@ -1,0 +1,3 @@
+AVISO plano 10  cuadros 854–876 (12x): personaje 2 con la cabeza cortada por el borde del cuadro
+AVISO plano 11  cuadros 940–948 (5x): personaje 1 con la cabeza cortada por el borde del cuadro
+AVISO plano 8   cuadros 684–696 (7x): personaje 1 flota  sin apoyo (ok solo si salta/cae)
