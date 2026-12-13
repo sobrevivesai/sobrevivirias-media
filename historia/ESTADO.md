@@ -2,8 +2,14 @@
 
 ## Datos fijos
 - Cuenta: Instagram @sobrevivirias.z (Metricool blogId 8008179, zona horaria America/Argentina/Buenos_Aires).
-- Serie actual: **EL BÚNKER** (PISO 33 terminó en su Parte 16). Última parte programada: **EL BÚNKER Parte 14** (= Parte 30 de la cuenta). Carpeta `historia/bunker/parte14/`, escena `engine3d/src/ep/bunker-p14.ts`.
+- Serie actual: **EL BÚNKER** (PISO 33 terminó en su Parte 16). **EL BÚNKER terminó en su Parte 15** (= Parte 31 de la cuenta; carpeta `historia/bunker/parte15/`, escena `engine3d/src/ep/bunker-p15.ts`). **La próxima parte es la Parte 1 de una serie nueva: LA ISLA o EL APAGÓN** (4 a 7 episodios).
 - Publicación: **1 parte por día a las 12:00 (desde el 17/11; antes 16:00)** (hora de Argentina), en Instagram (Reel) y YouTube (Short).
+
+## Estado al 13/12
+- **BÚNKER Parte 15 (LA OTRA LLAVE, FINAL) programada para el 13/12 a las 12:00** (IG + YouTube, Metricool id 466108563). Siguió DESATARLO (estimación de la regla de predicción: 57%; **no es un conteo de votos**: el Reel de la Parte 14 tenía 0 comentarios; en el video no se anunció cifra: `votos: []`). Parte 14 publicada el 12/12 (IG: https://www.instagram.com/reel/Dg2lJYmusob/ · YouTube: https://www.youtube.com/shorts/H-5Pd9gAn3k). Publicaciones de Metricool en diciembre: 13 (con el límite de 20/mes, alcanza hasta el 20/12).
+- **Elección pendiente (serie nueva):** A) LA ISLA / B) EL APAGÓN. Mañana contar comentarios A/B; si no hay, usar la regla de predicción y arrancar la Parte 1 con el plan completo de la serie anotado acá.
+- Cierre: el atado era el hermano verdadero; el de arriba era su copia (guardaba sus recuerdos, por eso ayudaba); ella copia caras y voces; la reja del túnel pide las dos llaves; ella queda del lado del búnker tras la puerta de hierro y los hermanos salen al amanecer.
+- Técnica: `toon33.ts` admite `arms: "key"` (llave dibujada en la mano). QA: hermano atado al tubo (planos 1–3) marcado `qaIgnore` (contacto intencional contra la pared). Set nuevo `tun` (túnel con reja de dos cerraduras). `overlay.py`: texto del gancho 32 px más abajo para no pisar la insignia.
 
 ## Estado al 12/12
 - **BÚNKER Parte 14 (LA PUERTA) programada para el 12/12 a las 12:00** (IG + YouTube, Metricool id 465063274). Parte 13 publicada el 11/12 (IG: https://www.instagram.com/reel/Dg0Ah5QJvsN/ · YouTube: https://www.youtube.com/shorts/z_r9b6ErlTk). Siguió BAJAR Y CERRAR (estimación de la regla de predicción: 54%; **no es un conteo de votos**: los Reels de las Partes 10 a 13 tienen 0 comentarios en Metricool; en el video no se anunció cifra: `votos: []`). Elección pendiente: DESATARLO vs CERRAR CON LLAVE. Publicaciones de Metricool en diciembre: 12 (con el límite de 20/mes anotado antes, alcanzaría hasta el 20/12).
@@ -194,6 +200,7 @@ Reglas para cada serie nueva:
 | 27 = BÚNKER 11 | 9/12 12:00 (IG + YouTube, Metricool id 460642463) — 3D | (pendiente: ARREBATARLE LA LLAVE vs VOLVER AL BÚNKER) |
 | 28 = BÚNKER 12 | 10/12 12:00 (IG + YouTube, Metricool id 462210331) — 3D | 56% correr al búnker (predicción) |
 | 29 = BÚNKER 13 | 11/12 12:00 (IG + YouTube, Metricool id 463748548) — 3D | 54% bajar y cerrar (predicción) |
-| 30 = BÚNKER 14 | 12/12 12:00 (IG + YouTube, Metricool id 465063274) — 3D | (pendiente: DESATARLO vs CERRAR CON LLAVE) |
+| 30 = BÚNKER 14 | 12/12 12:00 (IG + YouTube, Metricool id 465063274) — 3D | 57% desatarlo (predicción) |
+| 31 = BÚNKER 15 | 13/12 12:00 (IG + YouTube, Metricool id 466108563) — 3D, FINAL | (pendiente: LA ISLA vs EL APAGÓN) |
 
 Nota: las Partes 1 y 2 se subieron a YouTube el 11/11 por la mañana.
