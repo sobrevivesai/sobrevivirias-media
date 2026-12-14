@@ -2,8 +2,22 @@
 
 ## Datos fijos
 - Cuenta: Instagram @sobrevivirias.z (Metricool blogId 8008179, zona horaria America/Argentina/Buenos_Aires).
-- Serie actual: **EL BÚNKER** (PISO 33 terminó en su Parte 16). **EL BÚNKER terminó en su Parte 15** (= Parte 31 de la cuenta; carpeta `historia/bunker/parte15/`, escena `engine3d/src/ep/bunker-p15.ts`). **La próxima parte es la Parte 1 de una serie nueva: LA ISLA o EL APAGÓN** (4 a 7 episodios).
+- Serie actual: **LA ISLA** (arrancó el 14/12, 6 partes; carpeta `historia/isla/`, escenas `engine3d/src/ep/isla-pN.ts`). EL BÚNKER terminó en su Parte 15.
 - Publicación: **1 parte por día a las 12:00 (desde el 17/11; antes 16:00)** (hora de Argentina), en Instagram (Reel) y YouTube (Short).
+
+## Estado al 14/12
+- **LA ISLA Parte 1 (LAS HUELLAS) programada para el 14/12 a las 12:00** (IG + YouTube, Metricool id 467476545). Ganó LA ISLA (estimación de la regla de predicción: 54%; **no es un conteo de votos**: el Reel de la Parte 15 del búnker todavía no tenía datos en Metricool; en el video no se anunció cifra: `votos: []`). Publicaciones de Metricool en diciembre: 14 (con el límite de 20/mes, alcanza hasta el 20/12).
+- **Elección pendiente:** A) DISPARAR LA BENGALA / B) SEGUIR LAS HUELLAS.
+- Parte 1: despiertas solo en la playa tras el naufragio; media botella de agua; cocos; fogata con ceniza tibia; huellas descalzas hacia la selva; una figura de pelo largo silba tres veces; un barco pasa a lo lejos; tienes una sola bengala.
+- Técnica: escena `isla-p1.ts` (playa, mar, selva, palmeras, fogata, huellas, barco hundido y barco lejano; luces `day`, `jungle`, `dusk`). Protagonista `NAUF` (gorra amarilla, remera turquesa) y `SOMBRA` (figura en silueta) en `castdefs.ts`; brazos `bottle` y `flare` en `toon33.ts`. Para la Parte 2, copiar `isla-p1.ts`.
+
+### Plan de LA ISLA (6 partes)
+1. LAS HUELLAS (hecha): naufragio, sin agua dulce, alguien más en la isla. Bengala o huellas.
+2. EL SILBIDO: con cualquiera de las dos opciones se llega a la persona de la selva (si disparas, el barco no la ve del todo y ella sale a apagarte la señal o a ayudarte; la bengala queda gastada). Es Nadia, sobreviviente de un naufragio anterior. Elección sobre confiar en ella.
+3. EL POZO: la única agua dulce; otro hombre (el Capitán) la controla. Elección sobre cómo conseguir agua.
+4. LA RADIO: entre los restos hay una radio sin batería; la batería la tiene el Capitán.
+5. LA TORMENTA: marea y tormenta; balsa o radio.
+6. FINAL: rescate, se resuelve quién es el Capitán y qué pasó con el barco de Nadia; votación de serie nueva: A) EL APAGÓN / B) ESTACIÓN POLAR.
 
 ## Estado al 13/12
 - **BÚNKER Parte 15 (LA OTRA LLAVE, FINAL) programada para el 13/12 a las 12:00** (IG + YouTube, Metricool id 466108563). Siguió DESATARLO (estimación de la regla de predicción: 57%; **no es un conteo de votos**: el Reel de la Parte 14 tenía 0 comentarios; en el video no se anunció cifra: `votos: []`). Parte 14 publicada el 12/12 (IG: https://www.instagram.com/reel/Dg2lJYmusob/ · YouTube: https://www.youtube.com/shorts/H-5Pd9gAn3k). Publicaciones de Metricool en diciembre: 13 (con el límite de 20/mes, alcanza hasta el 20/12).
@@ -201,6 +215,7 @@ Reglas para cada serie nueva:
 | 28 = BÚNKER 12 | 10/12 12:00 (IG + YouTube, Metricool id 462210331) — 3D | 56% correr al búnker (predicción) |
 | 29 = BÚNKER 13 | 11/12 12:00 (IG + YouTube, Metricool id 463748548) — 3D | 54% bajar y cerrar (predicción) |
 | 30 = BÚNKER 14 | 12/12 12:00 (IG + YouTube, Metricool id 465063274) — 3D | 57% desatarlo (predicción) |
-| 31 = BÚNKER 15 | 13/12 12:00 (IG + YouTube, Metricool id 466108563) — 3D, FINAL | (pendiente: LA ISLA vs EL APAGÓN) |
+| 31 = BÚNKER 15 | 13/12 12:00 (IG + YouTube, Metricool id 466108563) — 3D, FINAL | 54% la isla (predicción) |
+| 32 = ISLA 1 | 14/12 12:00 (IG + YouTube, Metricool id 467476545) — 3D, serie nueva | (pendiente: DISPARAR LA BENGALA vs SEGUIR LAS HUELLAS) |
 
 Nota: las Partes 1 y 2 se subieron a YouTube el 11/11 por la mañana.
