@@ -6,3 +6,6 @@ export const IBARRA: Outfit = { jacket: "#e9edf0", coat: "#eef1f3", pants: "#4a4
 export const ZOMBIE = (v = 0): Outfit => ({ jacket: ["#5a6a8a", "#7a5a4a", "#4a6a5a"][v % 3], pants: "#3b3f52", boots: "#3a2a20", hat: "hair", hair: ["#3a3a3a", "#6a4a2a", "#2a2a2a"][v % 3], zombie: true });
 export const BU: Outfit = { jacket: "#d9822b", pants: "#3b3f52", boots: "#3a2a20", hat: "hair", hair: "#2a2320", bandana: "#2f7fd6", pack: "#5a5f66", skin: "#f5c9a0" };
 export const ELLA: Outfit = { jacket: "#7d8794", pants: "#3b3f52", boots: "#3a2a20", hat: "hair", hair: "#1d171c", longHair: "#1d171c", skin: "#e9d3c4" };
+// LA ISLA: protagonista náufrago (gorra amarilla, remera turquesa) y la figura de la selva (solo silueta).
+export const NAUF: Outfit = { jacket: "#2a9d8f", pants: "#b89b6a", boots: "#5a3b2a", hat: "cap", cap: "#f2c230", hair: "#3a2418", skin: "#e8b98f" };
+export const SOMBRA: Outfit = { jacket: "#6a5a4a", pants: "#4a4238", boots: "#3a2a20", hat: "hair", hair: "#2a2018", longHair: "#2a2018", skin: "#c99067" };
