@@ -5,6 +5,12 @@
 - Serie actual: **LA ISLA** (arrancó el 14/12, 6 partes; carpeta `historia/isla/`, escenas `engine3d/src/ep/isla-pN.ts`). EL BÚNKER terminó en su Parte 15.
 - Publicación: **1 parte por día a las 12:00 (desde el 17/11; antes 16:00)** (hora de Argentina), en Instagram (Reel) y YouTube (Short).
 
+## Estado al 15/12
+- **LA ISLA Parte 2 (EL SILBIDO) programada para el 15/12 a las 12:00** (IG + YouTube, Metricool id 469264735). Parte 1 publicada el 14/12 (IG: https://www.instagram.com/reel/Dg7vh2APj5Y/ · YouTube: https://www.youtube.com/shorts/pypEGFR12tw). Siguió SEGUIR LAS HUELLAS (estimación de la regla de predicción: 56%; **no es un conteo de votos**; en el video no se anunció cifra: `votos: []`). Publicaciones de Metricool en diciembre: 15 (con el límite de 20/mes, alcanza hasta el 20/12).
+- **Elección pendiente:** A) CONFIAR EN ELLA / B) QUITARLE LA LANZA. Para la Parte 3 (EL POZO): con cualquiera de las dos Nadia termina llevándote al pozo, la única agua dulce, que controla el Capitán; si confías, ella te cuenta del Capitán; si le quitas la lanza, desconfía pero te necesita.
+- Parte 2: sigues las huellas por la selva; troncos con tajos (alguien cuenta los días); el silbido se acerca; claro con refugio de ramas y cuaderno con 41 rayas; una lanza te roza el cuello: es Nadia (la figura de la selva), 41 días sola, pregunta "¿vienes con el Capitán?".
+- Técnica: escena `isla-p2.ts` (playa + claro en la selva con refugio, cuaderno, árbol con marcas y lanza 3D que se orienta con `aim()`); `NADIA` en `castdefs.ts` (= SOMBRA sin silueta). Lanza y cuaderno con `qaIgnore`. Duración 43,0 s, QA 0 errores. Para la Parte 3, copiar `isla-p2.ts`.
+
 ## Estado al 14/12
 - **LA ISLA Parte 1 (LAS HUELLAS) programada para el 14/12 a las 12:00** (IG + YouTube, Metricool id 467476545). Ganó LA ISLA (estimación de la regla de predicción: 54%; **no es un conteo de votos**: el Reel de la Parte 15 del búnker todavía no tenía datos en Metricool; en el video no se anunció cifra: `votos: []`). Publicaciones de Metricool en diciembre: 14 (con el límite de 20/mes, alcanza hasta el 20/12).
 - **Elección pendiente:** A) DISPARAR LA BENGALA / B) SEGUIR LAS HUELLAS.
@@ -216,6 +222,8 @@ Reglas para cada serie nueva:
 | 29 = BÚNKER 13 | 11/12 12:00 (IG + YouTube, Metricool id 463748548) — 3D | 54% bajar y cerrar (predicción) |
 | 30 = BÚNKER 14 | 12/12 12:00 (IG + YouTube, Metricool id 465063274) — 3D | 57% desatarlo (predicción) |
 | 31 = BÚNKER 15 | 13/12 12:00 (IG + YouTube, Metricool id 466108563) — 3D, FINAL | 54% la isla (predicción) |
-| 32 = ISLA 1 | 14/12 12:00 (IG + YouTube, Metricool id 467476545) — 3D, serie nueva | (pendiente: DISPARAR LA BENGALA vs SEGUIR LAS HUELLAS) |
+| 32 = ISLA 1 | 14/12 12:00 (IG + YouTube, Metricool id 467476545) — 3D, serie nueva | 56% seguir las huellas (predicción) |
+
+| 33 = ISLA 2 | 15/12 12:00 (IG + YouTube, Metricool id 469264735) — 3D | 56% seguir las huellas (predicción) |
 
 Nota: las Partes 1 y 2 se subieron a YouTube el 11/11 por la mañana.
