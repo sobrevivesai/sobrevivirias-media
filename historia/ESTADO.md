@@ -5,6 +5,12 @@
 - Serie actual: **LA ISLA** (arrancó el 14/12, 6 partes; carpeta `historia/isla/`, escenas `engine3d/src/ep/isla-pN.ts`). EL BÚNKER terminó en su Parte 15.
 - Publicación: **1 parte por día a las 12:00 (desde el 17/11; antes 16:00)** (hora de Argentina), en Instagram (Reel) y YouTube (Short).
 
+## Estado al 16/12
+- **LA ISLA Parte 3 (EL POZO) programada para el 16/12 a las 12:00** (IG + YouTube, Metricool id 470955336). Parte 2 publicada el 15/12 (IG: https://www.instagram.com/reel/Dg-UB4XhYri/ · YouTube: https://www.youtube.com/shorts/HxgTej2CNzY); tenía 0 comentarios (3 reproducciones en IG según Metricool). Siguió CONFIAR EN ELLA por la regla de predicción (**no es un conteo de votos**; no se anunció cifra: `votos: []`, la voz dice "Decidiste confiar en ella"). Ojo: el guion de la Parte 2 sí dice "cincuenta y seis por ciento", aunque la nota del 15/12 diga que no se anunció cifra. Publicaciones de Metricool en diciembre: 16 (con el límite de 20/mes, alcanza hasta el 20/12).
+- **Elección pendiente:** A) NEGOCIAR (con el Capitán) / B) ROBAR DE NOCHE. Para la Parte 4 (LA RADIO): entre los restos hay una radio sin batería y la batería la tiene el Capitán; las dos opciones llevan a descubrirla.
+- Parte 3: Nadia te guía al único pozo; la fogata humea y no hay nadie; bajas el balde y bebes; el Capitán aparece detrás con un machete: "Esa agua es mía. Y se paga."
+- Técnica: escena `isla-p3.ts` (pozo con balde animado y fogata en el claro); `CAPITAN` en `castdefs.ts`; brazo `machete` en `toon33.ts`. Pozo y fogata con `qaIgnore` (decorado). Duración 43,9 s, QA 0 errores. Para la Parte 4, copiar `isla-p3.ts`.
+
 ## Estado al 15/12
 - **LA ISLA Parte 2 (EL SILBIDO) programada para el 15/12 a las 12:00** (IG + YouTube, Metricool id 469264735). Parte 1 publicada el 14/12 (IG: https://www.instagram.com/reel/Dg7vh2APj5Y/ · YouTube: https://www.youtube.com/shorts/pypEGFR12tw). Siguió SEGUIR LAS HUELLAS (estimación de la regla de predicción: 56%; **no es un conteo de votos**; en el video no se anunció cifra: `votos: []`). Publicaciones de Metricool en diciembre: 15 (con el límite de 20/mes, alcanza hasta el 20/12).
 - **Elección pendiente:** A) CONFIAR EN ELLA / B) QUITARLE LA LANZA. Para la Parte 3 (EL POZO): con cualquiera de las dos Nadia termina llevándote al pozo, la única agua dulce, que controla el Capitán; si confías, ella te cuenta del Capitán; si le quitas la lanza, desconfía pero te necesita.
@@ -225,5 +231,6 @@ Reglas para cada serie nueva:
 | 32 = ISLA 1 | 14/12 12:00 (IG + YouTube, Metricool id 467476545) — 3D, serie nueva | 56% seguir las huellas (predicción) |
 
 | 33 = ISLA 2 | 15/12 12:00 (IG + YouTube, Metricool id 469264735) — 3D | 56% seguir las huellas (predicción) |
+| 34 = ISLA 3 | 16/12 12:00 (IG + YouTube, Metricool id 470955336) — 3D | confiar en ella (predicción, sin cifra) |
 
 Nota: las Partes 1 y 2 se subieron a YouTube el 11/11 por la mañana.
