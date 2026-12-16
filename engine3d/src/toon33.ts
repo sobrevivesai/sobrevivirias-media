@@ -441,7 +441,7 @@ export type FrontOpts = {
   prop?: Prop; tilt?: number; headTilt?: number; wave?: number;
   /** canvas angle the key light comes FROM (painted crescent + thick outline side) */
   light?: number; facing?: -1 | 0 | 1; seed?: number;
-  back?: boolean; arms?: "reach" | "up" | "point" | "hold" | "syringe" | "cover" | "hip" | "mic" | "key" | "bottle" | "flare"; armK?: number;
+  back?: boolean; arms?: "reach" | "up" | "point" | "hold" | "syringe" | "cover" | "hip" | "mic" | "key" | "bottle" | "flare" | "machete"; armK?: number;
 };
 
 const footStroke = (p: Pen, a: P2, b: P2, w: number, col: string) => {
@@ -547,7 +547,7 @@ export const bodyFront = (p: Pen, o: Outfit, opts: FrontOpts) => {
     if (opts.arms === "cover") for (const s of [-1, 1]) mk(s, [x(s, 1.1, 8), S(s)[1] + 0.3 * HH], [x(s, 0.3, 0), chin - 0.12 * HH], true);
     if (opts.arms === "point") { arms.push({ pts: hg(-1), front: false }); mk(1, [x(1, 1.1, 22), S(1)[1] - 0.04 * HH], [x(1, 1.1, 50), S(1)[1] - 0.1 * HH]); }
     if (opts.arms === "hold") { arms.push({ pts: hg(1), front: false }); mk(-1, [x(-1, 0.2, 0), S(-1)[1] + 0.5 * HH], [x(1, 0.95, 4), chin + 0.86 * HH], true); }
-    if (opts.arms === "syringe" || opts.arms === "mic" || opts.arms === "key" || opts.arms === "bottle" || opts.arms === "flare") { arms.push({ pts: hg(-1), front: false }); mk(1, [x(1, 1.12, 16), S(1)[1] + 0.2 * HH], [x(1, 1.15, 30), S(1)[1] - 0.12 * HH], true); }
+    if (opts.arms === "syringe" || opts.arms === "mic" || opts.arms === "key" || opts.arms === "bottle" || opts.arms === "flare" || opts.arms === "machete") { arms.push({ pts: hg(-1), front: false }); mk(1, [x(1, 1.12, 16), S(1)[1] + 0.2 * HH], [x(1, 1.15, 30), S(1)[1] - 0.12 * HH], true); }
     if (opts.arms === "hip") for (const s of [-1, 1]) mk(s, [x(s, 1.25, 18), S(s)[1] + 0.35 * HH], [x(s, 0.95, 2), torsoBot - 0.35 * HH]);
   }
   const drawArm = (a: Arm) => { p.stroke(curve(a.pts[0], a.pts[1], a.pts[2]), 5.2 * u, armCol); p.dot(a.pts[2][0], a.pts[2][1], 5.5 * u); };
@@ -624,6 +624,9 @@ export const bodyFront = (p: Pen, o: Outfit, opts: FrontOpts) => {
     p.poly([[hx - 13 * u, hy - 40 * u], [hx - 5 * u, hy - 50 * u], [hx - 5 * u, hy - 58 * u], [hx + 5 * u, hy - 58 * u], [hx + 5 * u, hy - 50 * u], [hx + 13 * u, hy - 40 * u], [hx + 13 * u, hy + 14 * u], [hx - 13 * u, hy + 14 * u]], "#dff1fb", 2.4 * u);
     p.poly([[hx - 11 * u, hy - 12 * u], [hx + 11 * u, hy - 12 * u], [hx + 11 * u, hy + 12 * u], [hx - 11 * u, hy + 12 * u]], "#3fa4e0", 0);
     p.poly([[hx - 6 * u, hy - 66 * u], [hx + 6 * u, hy - 66 * u], [hx + 6 * u, hy - 57 * u], [hx - 6 * u, hy - 57 * u]], "#2f6fd0", 2 * u); p.dot(hx, hy, 6 * u); }
+  if (opts.arms === "machete") { const [hx, hy] = arms[1].pts[2];
+    p.poly([[hx - 6 * u, hy - 8 * u], [hx - 8 * u, hy - 70 * u], [hx - 2 * u, hy - 92 * u], [hx + 16 * u, hy - 84 * u], [hx + 12 * u, hy - 60 * u], [hx + 6 * u, hy - 8 * u]], "#cfd6dc", 3 * u);
+    p.poly([[hx - 7 * u, hy - 10 * u], [hx + 7 * u, hy - 10 * u], [hx + 7 * u, hy + 16 * u], [hx - 7 * u, hy + 16 * u]], "#5a3b2a", 2.4 * u); p.dot(hx, hy, 6 * u); }
   if (opts.arms === "flare") { const [hx, hy] = arms[1].pts[2];
     p.poly([[hx - 8 * u, hy - 56 * u], [hx + 8 * u, hy - 56 * u], [hx + 8 * u, hy + 18 * u], [hx - 8 * u, hy + 18 * u]], "#d8362e", 2.6 * u);
     p.poly([[hx - 10 * u, hy - 66 * u], [hx + 10 * u, hy - 66 * u], [hx + 10 * u, hy - 55 * u], [hx - 10 * u, hy - 55 * u]], "#f2c230", 2.4 * u); p.dot(hx, hy, 6 * u); }

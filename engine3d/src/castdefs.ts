@@ -10,3 +10,4 @@ export const ELLA: Outfit = { jacket: "#7d8794", pants: "#3b3f52", boots: "#3a2a
 export const NAUF: Outfit = { jacket: "#2a9d8f", pants: "#b89b6a", boots: "#5a3b2a", hat: "cap", cap: "#f2c230", hair: "#3a2418", skin: "#e8b98f" };
 export const SOMBRA: Outfit = { jacket: "#6a5a4a", pants: "#4a4238", boots: "#3a2a20", hat: "hair", hair: "#2a2018", longHair: "#2a2018", skin: "#c99067" };
 export const NADIA: Outfit = { ...SOMBRA };  // la figura de la selva, ya sin silueta (Parte 2 de LA ISLA)
+export const CAPITAN: Outfit = { jacket: "#27344f", coat: "#2c3a58", pants: "#3a342c", boots: "#1f1a18", hat: "cap", cap: "#eef0f2", hair: "#8a8a90", moustache: "#77777d", buttons: "#e8c45a", skin: "#d8a57a", build: "stout" };  // el Capitán (LA ISLA Parte 3)
