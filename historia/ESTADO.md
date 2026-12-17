@@ -5,6 +5,13 @@
 - Serie actual: **LA ISLA** (arrancó el 14/12, 6 partes; carpeta `historia/isla/`, escenas `engine3d/src/ep/isla-pN.ts`). EL BÚNKER terminó en su Parte 15.
 - Publicación: **1 parte por día a las 12:00 (desde el 17/11; antes 16:00)** (hora de Argentina), en Instagram (Reel) y YouTube (Short).
 
+## Estado al 17/12
+- **LA ISLA Parte 4 (LA RADIO) programada para el 17/12 a las 12:00** (IG + YouTube, Metricool id 472621032). Parte 3 publicada el 16/12 (IG: https://www.instagram.com/reel/DhA5Fl2Os8u/ · YouTube: https://www.youtube.com/shorts/47gxrGdPlHg). Siguió NEGOCIAR (estimación de la regla de predicción: 57%; **no es un conteo de votos**; en el video no se anunció cifra: `votos: []`). Publicaciones de Metricool en diciembre: 17 (con el límite de 20/mes, alcanza hasta el 20/12).
+- Comentarios vistos en Metricool hoy: 1 en el Reel de la Parte 1, 1 en el de la Parte 2 y 2 en el Short de la Parte 1 (Metricool no muestra el texto; el dueño puede leer si son votos A/B). La Parte 3 todavía no tenía datos.
+- **Elección pendiente:** A) DAR LA BENGALA / B) ROBAR LA BATERÍA. Para la Parte 5 (LA TORMENTA): con cualquiera de las dos, la tormenta llega y hay que elegir balsa o radio.
+- Parte 4: el Capitán te llena la botella y quedas en deuda; radio en la playa sin batería; te presta la batería un minuto; la radio dice "Si alguien oye esto: no confíen en el Capitán"; él la arranca: "La batería vale tu bengala."
+- Técnica: escena `isla-p4.ts` (radio con batería, cables y luz sobre un cajón, `qaIgnore`); brazo `battery` en `toon33.ts`. Duración 41,5 s, QA 0 errores. Para la Parte 5, copiar `isla-p4.ts`.
+
 ## Estado al 16/12
 - **LA ISLA Parte 3 (EL POZO) programada para el 16/12 a las 12:00** (IG + YouTube, Metricool id 470955336). Parte 2 publicada el 15/12 (IG: https://www.instagram.com/reel/Dg-UB4XhYri/ · YouTube: https://www.youtube.com/shorts/HxgTej2CNzY); tenía 0 comentarios (3 reproducciones en IG según Metricool). Siguió CONFIAR EN ELLA por la regla de predicción (**no es un conteo de votos**; no se anunció cifra: `votos: []`, la voz dice "Decidiste confiar en ella"). Ojo: el guion de la Parte 2 sí dice "cincuenta y seis por ciento", aunque la nota del 15/12 diga que no se anunció cifra. Publicaciones de Metricool en diciembre: 16 (con el límite de 20/mes, alcanza hasta el 20/12).
 - **Elección pendiente:** A) NEGOCIAR (con el Capitán) / B) ROBAR DE NOCHE. Para la Parte 4 (LA RADIO): entre los restos hay una radio sin batería y la batería la tiene el Capitán; las dos opciones llevan a descubrirla.
