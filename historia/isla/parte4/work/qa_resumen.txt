@@ -1,0 +1,2 @@
+QA: sin problemas
+QA: 0 errores, 0 avisos (detalle en work/qa.txt)
