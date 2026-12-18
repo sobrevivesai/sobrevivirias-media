@@ -6,6 +6,13 @@
 - Publicación: **1 parte por día a las 12:00** (plan gratis de Metricool, 20/mes). Si el dueño pasa a plan pago: 2 por día (12:00 y 19:00). Redes: Instagram (Reel) + YouTube (Short) + TikTok cuando esté conectado.
 - **Diciembre:** quedan 3 publicaciones del plan gratis (18, 19 y 20/12). Del 21 al 31/12, si no hay plan pago, se renderizan las partes igual y quedan en `videos/` como "pendiente de publicar".
 
+## Estado al 18/12 (mañana)
+- **Ejecución automática del 18/12: no se creó ni programó nada nuevo.** APAGÓN Parte 1 (EL TIMBRE) ya está programada para hoy 12:00 (IG Reel + YouTube Short, Metricool id 473768510, verificado en getScheduledPosts). TikTok sigue sin conectar.
+- Vistas IG Reels (Metricool, 18/12): LA ISLA P1 156, P2 135, P3 141, P4 2 (recién publicada); BÚNKER P12 145, P13 239, P14 473, P15 302. Comentarios: 0-1 por Reel (sin votos A/B visibles).
+- **Elección pendiente en LA ISLA (P4):** A) DAR LA BENGALA / B) ROBAR LA BATERÍA — la serie está pausada, no afecta a APAGÓN.
+- **Elección pendiente en APAGÓN P1:** A) ABRIRLE / B) QUEDARTE EN SILENCIO (decide la Parte 2 del 19/12; si no hay comentarios, usar la regla de predicción).
+- Plan gratis: quedan 2 publicaciones en diciembre (19 y 20/12).
+
 ## Estado al 17/12 (noche) — CAMBIO DE FORMATO
 - Análisis (Metricool, Instagram): Partes 1–9 (dibujo 2D de palitos, 16:00) promediaron ~1.350 vistas y 22 s de visualización media; Partes 10–34 (cartoon 3D, 12:00) ~370 vistas y 12 s. En el nicho, las cuentas grandes de historias interactivas con palitos (zombis/terror, "los comentarios deciden") tienen sus Parte 1 con millones de vistas y caen fuerte en las siguientes.
 - Decisión: volver al formato dibujado 2D (v7) con gancho en el cuadro 0, 25–35 s, series de 4 partes y más "Parte 1". TikTok cuando el dueño lo conecte en Metricool.
