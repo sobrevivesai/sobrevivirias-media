@@ -90,7 +90,7 @@ def figure(sd, x, y, s=1.0, pose="stand", t=0.0, who="you", look=0.0, face=True,
         bc = BAG if who == "you" else (96, 70, 96)
         sd.spoly([(neck[0] - 66 * s, neck[1] + 16 * s), (neck[0] - 18 * s, neck[1] + 14 * s), (hip[0] - 18 * s, hip[1] - 14 * s), (hip[0] - 66 * s, hip[1] - 10 * s)], fill=bc, w=4 * s)
     # torso (campera)
-    tc = ((214, 216, 206) if who == "zdoc" else ZCLOTH) if z else (LJACKET if who == "lucia" else ((214, 120, 52) if who == "marta" else (JACKET if who == "you" else ((236, 234, 226) if who == "scientist" else (90, 96, 84)))))
+    tc = ((214, 216, 206) if who == "zdoc" else ZCLOTH) if z else (LJACKET if who == "lucia" else ((214, 120, 52) if who == "marta" else ((128, 96, 132) if who == "vecina" else (JACKET if who == "you" else ((236, 234, 226) if who == "scientist" else (90, 96, 84))))))
     tor = [shL, shR, hpR, hpL] if not z else [shL, shR, (hpR[0] + 6 * s, hpR[1]), (hip[0] + 6 * s, hip[1] + 14 * s), (hpL[0] + 4 * s, hpR[1] + 2 * s)]
     sd.spoly(tor, fill=tc, w=4.5 * s)
     # brazos
@@ -141,6 +141,9 @@ def figure(sd, x, y, s=1.0, pose="stand", t=0.0, who="you", look=0.0, face=True,
     if who == "scientist":
         sd.chord([hx - r - 4 * s, hy - r - 6 * s, hx + r + 4 * s, hy + r * 0.2], 180, 360, fill=(196, 196, 200))
         for sx in (-1, 1): sd.ellipse([hx + sx * (r + 2 * s) - 9 * s, hy - 14 * s, hx + sx * (r + 2 * s) + 9 * s, hy + 22 * s], fill=(196, 196, 200))
+    if who == "vecina":
+        sd.chord([hx - r - 5 * s, hy - r - 6 * s, hx + r + 5 * s, hy + r * 0.35], 180, 360, fill=(200, 198, 204))
+        sd.sell([hx - 22 * s, hy - r - 34 * s, hx + 22 * s, hy - r + 6 * s], fill=(200, 198, 204), w=3 * s)
     if who == "soldier":
         sd.chord([hx - r - 6 * s, hy - r - 8 * s, hx + r + 6 * s, hy + r * 0.5], 180, 360, fill=(80, 92, 64))
     if face:
@@ -478,7 +481,7 @@ def dynamic(kind, sd, t, T, dur, b):
             xx = BW / 2 + 120 - 160 + i * 140 + math.sin(T * 3 + i) * 26; sd.rect([xx - 40, 1676, xx + 40, 1690], 0, fill=(30, 26, 30))
     if kind == "peephole":
         if b.get("far_zombie"): figure(sd, BW / 2 + math.sin(T * 0.6) * 18, 1076, 0.3 + t * 0.012, "walk", T, "zombie")
-        figure(sd, BW / 2, 2080, 3.4, "stand", T, "lucia", look=0)
+        figure(sd, BW / 2, 2080, 3.4, "stand", T, b.get("peep_who", "lucia"), look=b.get("peep_look", 0), face=b.get("peep_face", True))
     if kind == "radio":
         for k_ in range(4):
             ph = (t * 0.8 + k_ / 4) % 1; rr = 60 + ph * 420; cx, cy = BW / 2 + 360, 650
@@ -774,7 +777,6 @@ def hud_img(ep, h):
     im = Image.new("RGBA", (W * K, 200 * K)); sk = SK(im, K, 3)
     f = font(HAND, 64 * K); txt = f"DÍA {h.get('dia', 1)}"; tw = f.getlength(txt) / K
     sk.srect([40, 20, 40 + tw + 56, 120], fill=CREAM + (240,), w=4); sk.d.text(((40 + 28) * K, 70 * K), txt, font=f, fill=TXT, anchor="lm")
-    f2 = font(FONT_B, 26 * K); sk.d.text((48 * K, 136 * K), f"PISO 33 · PARTE {ep['parte']}", font=f2, fill=(250, 244, 236), stroke_width=4 * K, stroke_fill=(40, 30, 30))
     x = W - 40
     items = []
     if "comida" in h and h["comida"] >= 0: items.append(("can", str(h["comida"]), REDC if h["comida"] <= 2 else TXT))
@@ -921,7 +923,7 @@ if __name__ == "__main__":
         make_beat(ep, ep["beats"][bi], T0)(float(sys.argv[4])).save(sys.argv[5])
     elif sys.argv[1] == "dur":
         ep = json.load(open(sys.argv[2])); print(round(P.prepare(ep)[0], 1))
-    elif sys.argv[1] not in ("v6", "p6"): main(sys.argv[1], sys.argv[2])
+    elif sys.argv[1] not in ("v6", "p6", "v7", "p7"): main(sys.argv[1], sys.argv[2])
 
 # ================================================================ v6: voz mejorada, audio limpio, portada
 import hashlib, inspect, tempfile
@@ -964,6 +966,7 @@ _src = _src.replace('wind = np.convolve(rng.standard_normal(n), np.ones(500) / 5
 _src = _src.replace('return 0.12 * s', 'return 0.035 * np.convolve(s, np.ones(20) / 20, "same")')
 _src = _src.replace('add(t0, static(dd), 0.6)', 'add(t0, static(dd), 0.15)')
 _src = _src.replace('out = np.tanh(out * 1.1) * 0.92', 'out = out / max(1e-6, np.abs(out).max()) * 0.9')
+_src = _src.replace('            if s == "power":', '            if s == "bell":\n                for bt in b.get("bells", [0.3]): add(t0 + bt, ding() * 1.2); add(t0 + bt + 0.45, ding() * 0.9)\n            if s == "power":')
 _src = _src.replace('def build_audio(', 'def build_audio2(')
 exec(_src, P.__dict__); build_audio2 = P.build_audio2
 
@@ -1018,3 +1021,87 @@ if __name__ == "__main__" and len(sys.argv) > 1 and sys.argv[1] == "p6":
     if _ep.get("cover"): _ep["beats"].insert(0, {"scene": "cover", "dur": 0.7, **_ep["cover"]})
     prepare2(_ep); _bi = int(sys.argv[3]); _b = _ep["beats"][_bi]; _T0 = sum(x["dur"] for x in _ep["beats"][:_bi])
     (cover_frame(_ep, _b) if _b["scene"] == "cover" else make_beat(_ep, _b, _T0)(float(sys.argv[4]))).save(sys.argv[5])
+
+# ================================================================ v7: voz Piper (la elegida), gancho en el cuadro 0, sin portada, "COMENTA A O B"
+def tts7(text, voice=None, speed=None):
+    """Voz Piper con prosodia (engine3d/py/voice.py). voice=None/'narrador' -> narrador; cualquier otro -> voz secundaria."""
+    key = hashlib.md5(f"v7|{text}|{voice}".encode()).hexdigest()[:16]; p = os.path.join(S.CACHE, key + ".npy")
+    if not os.path.exists(p):
+        global _V7
+        if "_V7" not in globals():
+            sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "engine3d", "py")); import voice as _V7
+            _V7.SR = SR
+        other = voice not in (None, "", "narrador", "em_alex")
+        a = _V7.tts(text.replace("*", ""), _V7.OTHER if other else _V7.NARR, float(os.environ.get("LS", "0.86")), "", 1, 3)
+        np.save(p, a.astype(np.float32))
+    a = np.load(p); return a / (np.abs(a).max() + 1e-6) * 0.92
+
+def prepare7(ep):
+    T = 0; tracks = []
+    for i, b in enumerate(ep["beats"]):
+        if not b.get("say"):
+            b.setdefault("dur", 0.8); T += b["dur"]; continue
+        a = tts7(b["say"], b.get("voz")); vd = len(a) / SR; lead = 0.05 if i == 0 else 0.12
+        words = b.get("cap", b["say"]).split(); b["_words"] = words; b["_times"] = S.word_times(words, vd, lead)
+        extra = 3.4 if b["scene"] == "choice" else b.get("pausa", 0.28)
+        b["dur"] = max(b.get("min", 0), round(lead + vd + extra, 2))
+        if b["scene"] == "choice": b["_cd0"] = lead + vd + 0.1
+        tracks.append((T + lead, a)); T += b["dur"]
+    return T, tracks
+
+def hook_overlay(ep, frame, T):
+    """Texto grande del gancho + insignia de la serie, desde el cuadro 0 mientras dura el primer beat."""
+    end = ep["beats"][0]["dur"]
+    if T > end + 0.25: return frame
+    al = max(0.0, min(1.0, 1 - (T - end) / 0.25)); k = ease(min(1, T / 0.15))
+    lay = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(lay)
+    words = ep["gancho_texto"].upper().split(); lines = [" ".join(words[:2]), " ".join(words[2:])] if len(words) > 2 else [" ".join(words)]
+    sz = int(150 + 30 * (1 - k))
+    for j, ln in enumerate([l for l in lines if l]):
+        d.text((W / 2, 430 + j * (sz + 6)), ln, font=ImageFont.truetype(HAND, sz), anchor="ms", fill=(255, 214, 120) if j == len(lines) - 1 else (255, 246, 236), stroke_width=12, stroke_fill=(36, 26, 28))
+    pl = title_pill(f"{ep.get('serie', '')} · PARTE {ep['parte']}"); lay.paste(pl, ((W - pl.width) // 2, 150), pl)
+    if al < 1: a_ = np.asarray(lay).copy(); a_[..., 3] = (a_[..., 3] * al).astype(np.uint8); lay = Image.fromarray(a_)
+    out = frame.convert("RGBA"); out.alpha_composite(lay)
+    if T < 0.12: out = Image.blend(out, Image.new("RGBA", (W, H), (255, 250, 240, 255)), 0.5 * (1 - T / 0.12))
+    return out.convert("RGB")
+
+def cta_overlay(frame):
+    pl = title_pill("COMENTA  A  O  B"); big = pl.resize((int(pl.width * 1.35), int(pl.height * 1.35)), Image.LANCZOS)
+    out = frame.convert("RGBA"); out.alpha_composite(big, ((W - big.width) // 2, 960 - big.height // 2)); return out.convert("RGB")
+
+def main7(cfg, out):
+    global VIG
+    if VIG is None: VIG = S.make_vig()
+    ep = json.load(open(cfg))
+    total, tracks = prepare7(ep); print("duración", round(total, 1), flush=True)
+    tmp = out + "_parts"; os.makedirs(tmp, exist_ok=True); parts = []; T0 = 0
+    for i, b in enumerate(ep["beats"]):
+        pth = os.path.join(tmp, f"b{i:02d}.mp4"); parts.append(pth); n = int(round(b["dur"] * FPS))
+        p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
+                              "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", pth + ".tmp.mp4"], stdin=subprocess.PIPE)
+        fa = make_beat(ep, b, T0)
+        for k_ in range(n):
+            fr = fa(k_ / FPS)
+            if i == 0 and ep.get("gancho_texto"): fr = hook_overlay(ep, fr, k_ / FPS)
+            if b["scene"] == "choice" and k_ / FPS > b.get("_cd0", 0): fr = cta_overlay(fr)
+            p.stdin.write(fr.tobytes())
+        p.stdin.close(); assert p.wait() == 0; os.replace(pth + ".tmp.mp4", pth); T0 += b["dur"]
+    with open(os.path.join(tmp, "list.txt"), "w") as f:
+        for p_ in parts: f.write(f"file '{os.path.abspath(p_)}'\n")
+    real = sum(int(round(b["dur"] * FPS)) for b in ep["beats"]) / FPS; wav = os.path.join(tmp, "audio.wav")
+    with wave.open(wav, "wb") as w_: w_.setnchannels(1); w_.setsampwidth(2); w_.setframerate(SR); w_.writeframes(build_audio2(ep, real, tracks).tobytes())
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", os.path.join(tmp, "list.txt"), "-i", wav, "-map", "0:v", "-map", "1:a",
+                    "-c:v", "copy", "-af", "highpass=f=35,loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart", out + ".tmp.mp4"], check=True)
+    os.replace(out + ".tmp.mp4", out); print("listo", out, round(real, 1), "s")
+
+def preview7(cfg, bi, t, png):
+    global VIG
+    if VIG is None: VIG = S.make_vig()
+    ep = json.load(open(cfg)); prepare7(ep); b = ep["beats"][bi]; T0 = sum(x["dur"] for x in ep["beats"][:bi])
+    fr = make_beat(ep, b, T0)(t)
+    if bi == 0 and ep.get("gancho_texto"): fr = hook_overlay(ep, fr, t)
+    if b["scene"] == "choice" and t > b.get("_cd0", 0): fr = cta_overlay(fr)
+    fr.save(png)
+
+if __name__ == "__main__" and len(sys.argv) > 1 and sys.argv[1] == "v7": main7(sys.argv[2], sys.argv[3])
+if __name__ == "__main__" and len(sys.argv) > 1 and sys.argv[1] == "p7": preview7(sys.argv[2], int(sys.argv[3]), float(sys.argv[4]), sys.argv[5])

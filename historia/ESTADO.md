@@ -2,8 +2,15 @@
 
 ## Datos fijos
 - Cuenta: Instagram @sobrevivirias.z (Metricool blogId 8008179, zona horaria America/Argentina/Buenos_Aires).
-- Serie actual: **LA ISLA** (arrancó el 14/12, 6 partes; carpeta `historia/isla/`, escenas `engine3d/src/ep/isla-pN.ts`). EL BÚNKER terminó en su Parte 15.
-- Publicación: **1 parte por día a las 12:00 (desde el 17/11; antes 16:00)** (hora de Argentina), en Instagram (Reel) y YouTube (Short).
+- **Serie actual: APAGÓN** (formato v7 dibujado 2D, desde el 18/12; carpeta `historia/apagon/`, render con `engine/beanie.py v7`). **LA ISLA queda pausada en su Parte 4** (formato 3D archivado; el dueño autorizó cambiar todo para crecer). EL BÚNKER terminó en su Parte 15.
+- Publicación: **1 parte por día a las 12:00** (plan gratis de Metricool, 20/mes). Si el dueño pasa a plan pago: 2 por día (12:00 y 19:00). Redes: Instagram (Reel) + YouTube (Short) + TikTok cuando esté conectado.
+- **Diciembre:** quedan 3 publicaciones del plan gratis (18, 19 y 20/12). Del 21 al 31/12, si no hay plan pago, se renderizan las partes igual y quedan en `videos/` como "pendiente de publicar".
+
+## Estado al 17/12 (noche) — CAMBIO DE FORMATO
+- Análisis (Metricool, Instagram): Partes 1–9 (dibujo 2D de palitos, 16:00) promediaron ~1.350 vistas y 22 s de visualización media; Partes 10–34 (cartoon 3D, 12:00) ~370 vistas y 12 s. En el nicho, las cuentas grandes de historias interactivas con palitos (zombis/terror, "los comentarios deciden") tienen sus Parte 1 con millones de vistas y caen fuerte en las siguientes.
+- Decisión: volver al formato dibujado 2D (v7) con gancho en el cuadro 0, 25–35 s, series de 4 partes y más "Parte 1". TikTok cuando el dueño lo conecte en Metricool.
+- **APAGÓN Parte 1 (EL TIMBRE) ya está hecha** (`historia/apagon/parte1/`, `videos/apagon-parte1.mp4`) y programada para el 18/12 a las 12:00.
+- **Plan APAGÓN (4 partes):** 1) EL TIMBRE: tres días sin luz; a las 3 AM suena tu timbre, que sin electricidad no debería sonar; por la mirilla, la señora Rosa del quinto pide que le abras… pero se mudó hace un mes. Elección: A) abrirle / B) quedarte en silencio. 2) LA VOZ: según lo elegido, la "señora Rosa" se queda pegada a la puerta y empieza a decir tu nombre; abajo de la puerta pasa una nota escrita con tu letra; descubrís que el timbre funciona con una batería que alguien conectó desde el pasillo. Elección: trabar la puerta con muebles / escapar por el balcón al departamento de al lado. 3) EL EDIFICIO: en el edificio quedan pocos vecinos; la radio a pilas repite "no abran a nadie que diga su nombre"; la cosa del pasillo imita voces de gente que ya no está. Elección: bajar al sótano con el generador / subir a la terraza a hacer señales. 4) FINAL: enfrentás a lo que imita voces (se revela que viene de los que salieron de noche); escape al amanecer cuando vuelve la luz; cierre con votación de la serie siguiente (A) EL TÚNEL / B) LA CABAÑA).
 
 ## Estado al 17/12
 - **LA ISLA Parte 4 (LA RADIO) programada para el 17/12 a las 12:00** (IG + YouTube, Metricool id 472621032). Parte 3 publicada el 16/12 (IG: https://www.instagram.com/reel/DhA5Fl2Os8u/ · YouTube: https://www.youtube.com/shorts/47gxrGdPlHg). Siguió NEGOCIAR (estimación de la regla de predicción: 57%; **no es un conteo de votos**; en el video no se anunció cifra: `votos: []`). Publicaciones de Metricool en diciembre: 17 (con el límite de 20/mes, alcanza hasta el 20/12).

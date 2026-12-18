@@ -1,0 +1,8 @@
+file '/home/claude/sobrevivirias-media/historia/apagon/parte1/out.mp4_parts/b00.mp4'
+file '/home/claude/sobrevivirias-media/historia/apagon/parte1/out.mp4_parts/b01.mp4'
+file '/home/claude/sobrevivirias-media/historia/apagon/parte1/out.mp4_parts/b02.mp4'
+file '/home/claude/sobrevivirias-media/historia/apagon/parte1/out.mp4_parts/b03.mp4'
+file '/home/claude/sobrevivirias-media/historia/apagon/parte1/out.mp4_parts/b04.mp4'
+file '/home/claude/sobrevivirias-media/historia/apagon/parte1/out.mp4_parts/b05.mp4'
+file '/home/claude/sobrevivirias-media/historia/apagon/parte1/out.mp4_parts/b06.mp4'
+file '/home/claude/sobrevivirias-media/historia/apagon/parte1/out.mp4_parts/b07.mp4'

@@ -1,75 +1,47 @@
-# Procedimiento diario (lo ejecuta la tarea programada)
+# Procedimiento diario (lo ejecuta la tarea programada) — FORMATO v7 (desde el 18/12)
 
-Objetivo: cada día crear **1 parte nueva** de la serie en el **formato cartoon 3D** (desde la Parte 10), renderizarla, subirla a GitHub Pages y programarla en Instagram (Reel) y YouTube (Short) vía Metricool a las **12:00** (hora de Argentina). Sin intervención humana.
+Objetivo: llegar a 20.000 vistas por video. El formato cartoon 3D (`engine3d/`, Partes 10 a 34) rindió ~370 vistas de promedio contra ~1.350 del formato dibujado de palitos (Partes 1 a 9), así que **se vuelve al estilo dibujado 2D** (`engine/beanie.py`, modo `v7`), mejorado con lo que funciona en las cuentas grandes del nicho (historias interactivas de zombis/terror con palitos donde los comentarios deciden): gancho en el primer segundo, dilema simple de sí/no, videos cortos y muchas "Parte 1". `engine3d/` queda archivado (no usar).
 
-Formato (aprobado por el dueño el 17/11): personajes cartoon 2D (tarjetas dibujadas con `toon33.ts`) dentro de escenarios 3D con contorno de tinta, texturas pintadas, desenfoque de cámara y cámaras que se deslizan. Voz **Piper** (gratis, local): narrador `es_MX-claude-high`, otros personajes `es_MX-ald-medium`. **Subtítulos abajo** (bloques de 1–3 palabras, palabra activa en amarillo). Portada 0,7 s, resultado de la votación arriba al inicio, opciones A/B al final. Música y efectos a la mitad del volumen de la voz.
-El formato viejo (`engine/beanie.py`) queda solo como respaldo si el motor 3D falla sin arreglo.
+## Reglas del formato (obligatorias)
+- **Duración: 25–35 s** (unas 70–90 palabras en 7–9 frases). Nada de relleno.
+- **Cuadro 0 = gancho.** Sin portada. La primera frase es el dilema o la amenaza, en presente y segunda persona, de máximo 16 palabras, y termina con un giro o una pregunta ("Tres días sin luz en toda la ciudad. Y a las tres de la mañana… suena tu timbre."). `gancho_texto` = 2–4 palabras grandes que se ven desde el primer cuadro ("SUENA TU TIMBRE").
+- **Giro temprano (segundos 3–6):** un dato que da vuelta lo anterior y obliga a seguir mirando ("Pero sin electricidad… los timbres no funcionan.").
+- **Partes 2 en adelante:** la frase 2 resume en una línea lo anterior + lo que se eligió ("Decidiste no abrir. Pero la voz sigue ahí."), para que entienda alguien que llega nuevo. No usar la pantalla de "resultados".
+- **Final:** escena `choice` con un dilema binario y claro (A = acción arriesgada, B = acción segura), con el cartel "COMENTA A O B". La pregunta final es corta ("¿Le abres la puerta?").
+- **Series de 4 partes** (máximo 5). Las Parte 1 son las que más alcance tienen en el nicho: al terminar una serie, arrancar otra con un gancho nuevo. Planificar las 4 partes al crear la Parte 1 (anotarlo en ESTADO.md).
+- **Historias originales** (no copiar argumentos, personajes ni escenas de otras cuentas). Temas que funcionan: alguien golpea/llama a la puerta, apagón, zombis, algo imita voces, encierro, encuentro en la noche, "no abras a nadie".
+- **Personajes y escenarios** del motor 2D: `you` (vincha roja, mochila), `lucia`, `vecina`, `scientist`, `soldier`, `marta`, `zombie`, `zdoc`; escenas `door`, `door_bang`, `peephole` (con `peep_who`), `dark`, `window_night`, `window_day`, `tv`, `radio`, `kitchen`, `bath`, `stairs`, `street`, `street_side`, `signal`, `map`, `card`, `rooftop`, `hospital`, `heli`, `snow_walk`, `lab_*`, `choice`. Si hace falta un escenario o personaje nuevo, agregarlo en `engine/beanie.py` (funciones `bg`, `dynamic`, `figure`) con el mismo estilo de dibujo, y revisarlo con `p7` antes de renderizar.
+- **Coherencia:** lo que dice la voz se ve en la escena; nadie atraviesa nada; los objetos que se sostienen van en la mano; el HUD (`hud: {"dia": N}`) coincide con la historia.
+- **Voz:** Piper (narrador `es_MX-claude-high`, la que eligió el dueño); un personaje que habla usa `"voz": "otra"`. Sale de `engine3d/py/voice.py`, así que hay que correr `bash engine3d/setup.sh` (instala Piper) aunque no se use el motor 3D.
+
+## Frecuencia
+- **Plan gratis de Metricool (20 publicaciones por mes): 1 parte por día a las 12:00.**
+- Si el dueño pasa Metricool a un plan pago (sin límite), **2 partes por día: 12:00 y 19:00** (ESTADO.md dice cuál rige). En ese caso, cada ejecución hace las 2 partes.
 
 ## 1. Preparar
-- `git pull`. Ejecutar `bash engine3d/setup.sh` (three.js, Playwright + Chrome, voces Piper desde GitHub releases).
-- Leer `historia/ESTADO.md`, la carpeta de la última parte (`historia/<serie>/parteN/`: `script.json`, `episode.json`, `voices.json`) y su escena `engine3d/src/ep/<serie>-pN.ts`.
+- `git pull`; `bash engine/setup.sh` y `bash engine3d/setup.sh` (voz Piper).
+- Leer `historia/ESTADO.md` y la carpeta de la última parte (`historia/<serie>/parteN/ep.json`).
 
-## 2. Decidir quién ganó la última elección (regla de predicción)
-Predecí qué opción elegiría la mayoría pensando en cuál es la más viable para sobrevivir.
-- Opción claramente más lógica: 65–82%. Dilema o dos opciones razonables: 51–58%. Nunca 50/50 ni números redondos.
+## 2. Elegir qué ganó la votación anterior
+Mirar los comentarios en Metricool si hay datos. Si no hay votos suficientes, usar la regla de predicción: lo más lógico para sobrevivir gana con 60–75%; un dilema parejo, 51–58%. No inventar cifras en la voz salvo que haya votos reales: decir "Decidiste…".
 
-## 3. Escribir la parte nueva (estructura con GANCHO, obligatoria desde la Parte 12)
-Crear `historia/<serie>/parteN+1/` con:
-- `script.json`: lista de 12–15 frases, **100–125 palabras ⇒ 35–45 s**. Orden fijo:
-  - **Frase 0 = GANCHO (máx. 9 palabras, ~2 s).** El momento más fuerte de ESTE capítulo, dicho en presente y segunda persona, cortado justo antes de resolverse. Tiene que generar una pregunta que solo se responde viendo el video. Nada de "en el capítulo anterior", ni números de parte, ni saludos. Ejemplos: "Tu nombre no está en la lista… pero el de Lucía sí." / "Algo respira en el conducto. Y no es el soldado." / "La puerta se cerró sola. Desde afuera."
-  - **Frase 1 = CONTEXTO (máx. 16 palabras).** Para quien llega nuevo: quién eres, con quién y qué está en juego. Ej: "Lucía fue mordida hace seis días y no se transformó. Un científico quiere su sangre."
-  - **Frase 2 = RESULTADO de la votación, corto.** Ej: "Votaron ventilación: cincuenta y siete por ciento."
-  - Frases 3…: la historia, escalando hasta el momento del gancho (que tiene que aparecer de verdad, mismo plano) y un giro más.
-  - **Última frase = la pregunta con las 2 opciones.**
-  Segunda persona con "tú", español neutro, frases cortas, verbos de acción. Prohibido arrancar lento.
-- `episode.json`: `{"serie","parte","titulo","votos":[[57,"OPCIÓN GANADORA"],[43,"OTRA"]],"opciones":["OPCIÓN A","OPCIÓN B"],"frase_votos":2,"gancho_de":<índice de la frase del clímax>,"gancho_ancla":"<ancla del instante exacto del impacto>","gancho_desfase":0.3,"gancho_texto":"2-4 PALABRAS EN MAYÚSCULAS"}`. `gancho_texto` es el texto grande que se ve desde el cuadro 0 (ej. "LA PUERTA SE CERRÓ", "ALGO RESPIRA"). Las palabras deben coincidir con el gancho hablado o reforzarlo.
-- `voices.json`: `otra_voz` y `parlante` (índices de frases dichas por otro personaje / por un parlante o radio), `pausas` extra por frase. No hay portada: la voz arranca a los 0,12 s.
-- **Coherencia total:** todo lo que dice la voz se ve en el plano de esa frase. Mantener el aspecto de los personajes (`engine3d/src/castdefs.ts`). Nada de lo que un personaje no podría saber.
+## 3. Escribir y renderizar
+- Crear `historia/<serie>/parteN+1/ep.json` con `serie`, `parte`, `titulo`, `gancho_texto` y `beats` (cada beat: `scene`, `say`, cast, `hud`, `sfx`, `zoom`, etc.; copiar el estilo de `historia/apagon/parte1/ep.json`). `sfx` disponibles: boom, hit, groan, siren, rotor, static, water, heart, power, bell (con `bells`: [segundos]); golpes con `knocks`.
+- Vista previa de cuadros: `cd engine && python3 -I beanie.py p7 ../historia/<serie>/parteN+1/ep.json <beat> <t> /tmp/x.png` (revisar el cuadro 0 del beat 0, uno del medio y el `choice`).
+- Render (~1–2 min): `cd engine && python3 -I beanie.py v7 ../historia/<serie>/parteN+1/ep.json ../historia/<serie>/parteN+1/out.mp4`. Verificar duración 25–35 s y mirar 6 cuadros del video.
 
-## 4. Escena 3D
-- Copiar la escena de la parte anterior a `engine3d/src/ep/<serie>-pN+1.ts` y adaptarla: se reutilizan los escenarios (`SETS`) y se agregan nuevos con el mismo estilo (primitivas + texturas pintadas con `ctex`, contornos automáticos, luz con `LT`).
-- **Plano 0 (gancho):** no se programa aparte. La escena ya trae (desde `piso33-p11.ts`) el bloque `GANCHO`: mientras suena la frase 0 muestra el plano de la frase `gancho_de` con zoom lento. Ese plano tiene que ser el más impactante del video (cara de susto en primer plano, la amenaza visible, luz roja, etc.). Plano 1 (contexto): los personajes juntos y reconocibles. Plano 2 (votos): plano tranquilo de la situación (los porcentajes se dibujan arriba solos).
-- Un plano por frase: `S[i]` viene de `TIM.S` (inicio de la frase i). Los momentos clave usan anclas de `py/anchors.py` (editar ahí las palabras que disparan acciones, p. ej. un portazo).
-- Variar planos (general, dos personajes, inserto de objeto, reacción). Cámara siempre en movimiento suave. Personajes con `idle`/parpadeo, nunca congelados.
-- Encuadre vertical angosto: a 4 m solo entran ±0,8 m de ancho. Nada a menos de 1 m de la cámara tapando caras. Texto en escena legible (no espejado).
-
-## 4b. Reglas de coherencia física (obligatorias; las controla `engine3d/qa.mjs`)
-- **Nada se atraviesa.** Ningún objeto 3D puede cruzar a un personaje, y ningún personaje puede quedar metido en una pared, mueble, tanque o reja. Dejar al menos 0,5 m entre un personaje y cualquier pared o mueble (salvo que lo esté tocando a propósito, por ejemplo atado a un poste: en ese caso marcar ese objeto con `mesh.userData.qaIgnore = true` y anotarlo en ESTADO.md).
-- **Personajes separados:** al menos 0,6 m entre personajes y nunca uno tapando a otro en pantalla. Si están en fila, escalonarlos en profundidad y en ancho para que se vean los dos.
-- **Objetos en la mano:** lo que un personaje sostiene (llave, linterna, arma, cuaderno) se dibuja dentro de su tarjeta (con `Pen`, como la jeringa de `toon33.ts`) o se coloca exactamente en su mano. Nunca un objeto flotando al lado del cuerpo.
-- **Cámara:** a 1 m o más de cualquier personaje, nunca dentro de objetos o paredes, y sin objetos a menos de 1 m tapando el plano. Nada de primeros planos borrosos gigantes.
-- **Continuidad:** definir UNA vez por escena las posiciones fijas de personajes y muebles (constantes) y reutilizarlas en todos los planos de ese lugar. Si alguien se mueve, que se vea el movimiento.
-- **Apoyo:** los personajes pisan el suelo o una superficie real (salvo cuando saltan o caen).
-- **Tamaños creíbles:** puertas ~2,1 m, escaleras con peldaños cada 0,3 m, personajes de ~1,9 m (escala 1); criaturas grandes como mucho escala 1,5.
-- La escena debe exponer `(window as any).__qa = { scene, cam, cards, SETS }` y respetar `__noRender` (copiar ese bloque de la escena anterior).
-
-## 5. Control de calidad y render
-- Hoja de cuadros: `bash engine3d/make.sh historia/<serie>/parteN+1 src/ep/<serie>-pN+1.ts stills` (~40 s). Genera `stills/sheet.jpg` y corre el **control automático `qa.mjs`** (revisa todos los cuadros sin renderizar, ~10 s): personajes encimados o tapados, objetos que atraviesan personajes, personajes dentro de paredes/muebles, cámara dentro de objetos o pegada a un personaje, cabezas cortadas, personajes flotando.
-- **Corregir TODOS los ERROR** (mover personajes, objetos o cámara) y revisar los AVISO mirando la hoja. Repetir hasta que el QA dé 0 errores. El render completo se niega a arrancar si hay errores (solo se puede forzar con `QA_OK=1` cuando el contacto es intencional, está marcado con `qaIgnore` y anotado).
-- Render completo en segundo plano (≈ 50 min, 810×1440 escalado a 1080×1920): `bash engine3d/make.sh historia/<serie>/parteN+1 src/ep/<serie>-pN+1.ts full`. Si se corta, volver a correrlo: retoma los cuadros que faltan.
-- El cuadro 0 tiene que mostrar el impacto ya ocurriendo (no el momento previo): usar `gancho_ancla` con el ancla del impacto y `gancho_desfase` ~0,3.
-- La insignia "SERIE · PARTE N" solo aparece en la portada (mientras suena el gancho).
-- En la hoja de cuadros revisar SIEMPRE el cuadro 0: tiene que ser la imagen más fuerte del video, con el texto del gancho legible.
-- Verificar: duración 35–45 s, y revisar 6 cuadros de `ofr/` (subtítulos legibles abajo, opciones al final).
-
-## Ahorro de uso (obligatorio)
-- **Reutilizar todo lo posible:** copiar la escena de la parte anterior y cambiar solo los planos, posiciones y textos. Mientras la historia siga en un lugar ya construido (`ext`, `lab`, `cor`, `cage`…), NO construir escenarios nuevos. Si hace falta uno, armarlo con piezas existentes (`room`, `bench`, `box`, `cyl`, texturas `ctex` ya hechas) y sumarlo a la misma escena para que lo reutilicen las partes siguientes.
-- Personajes: usar siempre `castdefs.ts` (no redibujar). Si aparece un personaje nuevo, agregarlo ahí una sola vez.
-- No releer archivos completos que ya leíste. Para editar, usar reemplazos puntuales en vez de reescribir el archivo entero.
-- Hoja de cuadros: idealmente 2 rondas; si el QA sigue con errores, seguir corrigiendo hasta 0 errores (el QA es rápido y no gasta render). No mirar cuadros sueltos uno por uno.
-- Render: lanzarlo en segundo plano y controlar con esperas largas (cada ~10 min), sin leer el log entero.
-- Verificación final: una sola hoja de 8–16 cuadros del video terminado.
-
-## 6. Subir y programar
+## 4. Subir y programar
 - Copiar `historia/<serie>/parteN/out.mp4` a `videos/<serie>-parteN.mp4`, commit y push a `main`. Esperar al menos 3 minutos para que GitHub Pages lo publique. Si Metricool responde que la URL "is not publicly accessible", esperar 2 minutos más y reintentar (hasta 3 veces).
 - URL pública: `https://sobrevivesai.github.io/sobrevivirias-media/videos/<serie>-parteN.mp4`
 - Metricool `createScheduledPost`, blogId `8008179`:
-  - Parte N+1 hoy a las 12:00, timezone America/Argentina/Buenos_Aires. Si ya pasó la hora, programar 10 minutos después de ahora.
-  - `providers: [{"network":"instagram"}]`, `instagramData: {"type":"REEL","showReelOnFeed":true,"isAiGenerated":true}`, `videoCoverMilliseconds: 300`, `autoPublish: true`.
-  - Texto: 1ª línea con PALABRAS CLAVE EN MAYÚSCULA + ` | PISO 33 · Parte N`; una línea de contexto; `👇 Comenta A o B: ... La mayoría decide la Parte N+1.`; máximo 5 hashtags.
-- **YouTube Shorts:** antes de programar, llamar a `getBrandSettings`. Si `networksData` incluye YouTube, agregar `{"network":"youtube"}` a `providers` en la misma publicación, con `youtubeData`: `{"title": "<título de hasta 100 caracteres con PALABRAS CLAVE EN MAYÚSCULA> | <SERIE> Parte N #shorts", "type": "short", "privacy": "public", "madeForKids": false, "isAiGeneratedContent": false, "category": "FILM_ANIMATION", "tags": ["zombies", "supervivencia", "historias interactivas", "tú decides", "<serie>"]}`. Si YouTube no está conectado, publicar solo en Instagram.
-- Si Metricool devuelve error (por ejemplo, el límite de 20 publicaciones por mes del plan gratis), no reintentar en bucle: dejarlo anotado y avisar.
+  - Horario: ver "Frecuencia" arriba (12:00 y, si el plan lo permite, 19:00), timezone America/Argentina/Buenos_Aires. Si ya pasó la hora, programar 10 minutos después de ahora.
+  - `providers: [{"network":"instagram"}]` (+ youtube y tiktok si están conectados, ver abajo), `instagramData: {"type":"REEL","showReelOnFeed":true,"isAiGenerated":true}`, `videoCoverMilliseconds: 400` (cuadro del gancho), `autoPublish: true`.
+  - `firstCommentText`: "¿A o B? 👇 La mayoría decide la Parte N+1" (comentario fijado para que la gente vote).
+  - Texto: 1ª línea = la PREGUNTA del gancho con PALABRAS CLAVE EN MAYÚSCULA (ej. "Suena tu TIMBRE en pleno APAGÓN… ¿le ABRES? 🚪"), luego ` <SERIE> · Parte N`; una línea de contexto; `👇 Comenta A o B. La mayoría decide la Parte N+1.`; 4–5 hashtags: #historiasinteractivas #tudecides #terror #animacion #<serie>.
+- **TikTok:** si `getBrandSettings` muestra TikTok conectado, agregar `{"network":"tiktok"}` con `tiktokData: {"privacyOption":"PUBLIC_TO_EVERYONE","title":"<misma pregunta del gancho>","isAigc":true}`.
+- **YouTube Shorts:** antes de programar, llamar a `getBrandSettings`. Si `networksData` incluye YouTube, agregar `{"network":"youtube"}` a `providers` en la misma publicación, con `youtubeData`: `{"title": "<la pregunta del gancho, hasta 80 caracteres, PALABRAS CLAVE EN MAYÚSCULA> #shorts", "type": "short", "privacy": "public", "madeForKids": false, "isAiGeneratedContent": false, "category": "FILM_ANIMATION", "tags": ["zombies", "supervivencia", "historias interactivas", "tú decides", "<serie>"]}`. Si YouTube no está conectado, publicar solo en Instagram.
+- **Límite del plan gratis de Metricool: 20 publicaciones por mes.** Antes de programar, contar con `getScheduledPosts` (y el registro de ESTADO.md) cuántas van en el mes. Si se llegó al límite, NO programar: dejar el video listo en `videos/`, anotarlo en ESTADO.md como "pendiente de publicar" y avisar al dueño. No reintentar en bucle ante errores.
 
-## 7. Cerrar
+## 5. Cerrar
 - Actualizar `historia/ESTADO.md`: última parte, resumen de lo que pasó, elección pendiente, hilos abiertos y registro de publicaciones. Commit y push.
 - Enviar un resumen corto al dueño: qué parte se programó, a qué hora, quién ganó cada votación y cualquier problema.

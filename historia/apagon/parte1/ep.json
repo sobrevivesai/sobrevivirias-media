@@ -1,0 +1,11 @@
+{"serie": "APAGÓN", "parte": 1, "titulo": "EL TIMBRE", "gancho_texto": "SUENA TU TIMBRE",
+ "beats": [
+  {"scene": "door", "say": "Tres días sin luz en toda la ciudad. Y a las tres de la mañana... suena tu timbre.", "cast": [{"who": "you", "x": 330, "y": 1680, "s": 1.5, "look": 1}], "sfx": "bell,heart", "bells": [0.0, 3.6], "zoom": [1.18, 1.05], "shake": 18},
+  {"scene": "dark", "say": "Pero sin electricidad... los timbres no funcionan.", "cast": [{"who": "you", "x": 430, "y": 1680, "s": 1.6, "pose": "flash"}], "flash_to": [1150, 900], "hud": {"dia": 3}, "sfx": "hit", "zoom": [1.0, 1.15], "red": true},
+  {"scene": "door", "say": "Te acercas a la puerta, despacio.", "cast": [{"who": "you", "x": 520, "y": 1680, "s": 1.5, "look": 1, "pose": "walk"}], "hud": {"dia": 3}, "sfx": "heart", "zoom": [1.0, 1.12]},
+  {"scene": "peephole", "say": "Por la mirilla ves a la señora Rosa, tu vecina del quinto.", "peep_who": "vecina", "sfx": "heart", "zoom": [1.0, 1.08], "y": 1560},
+  {"scene": "peephole", "say": "Dice que tiene frío. Que está sola. Que por favor le abras.", "peep_who": "vecina", "voz": "otra", "cap": "Dice que tiene frío. Que está sola. Que por favor le abras.", "zoom": [1.08, 1.2], "y": 1560},
+  {"scene": "peephole", "say": "Pero la señora Rosa... se mudó hace un mes.", "peep_who": "vecina", "peep_look": 0, "sfx": "boom", "zoom": [1.2, 1.5], "center": [0.5, 0.46], "red": true, "y": 1560, "pausa": 0.5},
+  {"scene": "door", "say": "Y el timbre vuelve a sonar.", "cast": [{"who": "you", "x": 260, "y": 1680, "s": 1.5, "look": 1, "pose": "wall"}], "hud": {"dia": 3}, "sfx": "bell", "bells": [0.9], "zoom": [1.05, 1.25], "pausa": 0.6},
+  {"scene": "choice", "say": "¿Le abres la puerta?", "no_caps": true, "sfx": "hit", "A": "SÍ, abrirle", "B": "NO, quedarte en silencio", "A_beat": {"scene": "peephole", "peep_who": "vecina"}, "A_view": [0.5, 0.45, 1.3], "B_beat": {"scene": "door", "cast": [{"who": "you", "x": 330, "y": 1680, "s": 1.5, "look": 1, "pose": "wall"}]}, "B_view": [0.45, 0.6, 1.2]}
+ ]}
