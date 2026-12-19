@@ -1,0 +1,10 @@
+{"serie": "APAGÓN", "parte": 2, "titulo": "TU PROPIA VOZ", "gancho_texto": "IMITA TU VOZ",
+ "beats": [
+  {"scene": "door", "say": "Decidiste no abrir. Pero del otro lado, alguien repite tus palabras... con tu voz.", "cast": [{"who": "you", "x": 260, "y": 1680, "s": 1.5, "look": 1, "pose": "wall"}], "hud": {"dia": 3}, "sfx": "heart", "zoom": [1.18, 1.05], "shake": 14},
+  {"scene": "door", "say": "Susurras: ¿quién es? Y desde el pasillo, igualito: ¿quién es?", "cast": [{"who": "you", "x": 260, "y": 1680, "s": 1.5, "look": 1, "pose": "wall"}], "hud": {"dia": 3}, "sfx": "hit", "zoom": [1.05, 1.2]},
+  {"scene": "door", "say": "Los golpes se detienen. Por fin, silencio.", "cast": [{"who": "you", "x": 300, "y": 1680, "s": 1.5, "look": 1, "pose": "wall"}], "hud": {"dia": 3}, "zoom": [1.2, 1.05], "pausa": 0.4},
+  {"scene": "kitchen", "say": "Hasta que la voz vuelve. Pero ya no viene del pasillo.", "cast": [{"who": "you", "x": 400, "y": 1680, "s": 1.5, "look": 1}], "hud": {"dia": 3}, "sfx": "heart", "zoom": [1.0, 1.15]},
+  {"scene": "dark", "say": "Viene de tu cocina. Y dice tu nombre.", "cast": [{"who": "you", "x": 430, "y": 1680, "s": 1.6, "pose": "flash"}], "flash_to": [1000, 900], "hud": {"dia": 3}, "sfx": "boom", "zoom": [1.0, 1.3], "red": true, "pausa": 0.4},
+  {"scene": "kitchen", "say": "La puerta nunca se abrió. Quien sea... ya estaba adentro.", "cast": [{"who": "you", "x": 300, "y": 1680, "s": 1.5, "look": 1, "pose": "wall"}], "hud": {"dia": 3}, "sfx": "heart", "zoom": [1.05, 1.25], "pausa": 0.5},
+  {"scene": "choice", "say": "¿Vas a la cocina?", "no_caps": true, "sfx": "hit", "A": "SÍ, ir a la cocina", "B": "NO, encerrarte en el baño", "A_beat": {"scene": "kitchen"}, "A_view": [0.5, 0.5, 1.2], "B_beat": {"scene": "bath"}, "B_view": [0.5, 0.5, 1.2]}
+ ]}
