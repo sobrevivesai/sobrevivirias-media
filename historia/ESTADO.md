@@ -6,6 +6,13 @@
 - Publicación: **1 parte por día a las 12:00** (plan gratis de Metricool, 20/mes). Si el dueño pasa a plan pago: 2 por día (12:00 y 19:00). Redes: Instagram (Reel) + YouTube (Short) + TikTok cuando esté conectado.
 - **Diciembre:** quedan 3 publicaciones del plan gratis (18, 19 y 20/12). Del 21 al 31/12, si no hay plan pago, se renderizan las partes igual y quedan en `videos/` como "pendiente de publicar".
 
+## Estado al 19/12 (mañana)
+- **APAGÓN Parte 2 (TU PROPIA VOZ, 28 s) programada para el 19/12 a las 12:00** (IG Reel + YouTube Short, Metricool id 475721371). Parte 1 publicada el 18/12 (IG: https://www.instagram.com/reel/DhGCpemo3kr/ · YouTube: https://www.youtube.com/shorts/Qf4bSBMgBno). Siguió QUEDARTE EN SILENCIO (regla de predicción, ~62%; **no es un conteo de votos**: Metricool todavía no mostraba datos de la P1; la voz dice "Decidiste no abrir", sin cifra). TikTok sigue sin conectar.
+- **Elección pendiente en APAGÓN P2:** A) IR A LA COCINA / B) ENCERRARTE EN EL BAÑO (decide la Parte 3 del 20/12; si no hay comentarios, B por la regla de predicción).
+- **Plan de la serie (4 partes):** P1 EL TIMBRE · P2 TU PROPIA VOZ (la voz imita la tuya y ya está dentro) · P3 lo que hay en la cocina/baño (se revela quién imita) · P4 desenlace.
+- Vistas IG Reels (Metricool, 19/12): LA ISLA P1 156, P2 135, P3 142, P4 195; BÚNKER P12 145, P13 239, P14 473, P15 302. APAGÓN P1 sin datos aún. Comentarios: 0-1 por Reel.
+- Plan gratis: con esta quedan 1 publicación en diciembre (20/12). Del 21 al 31/12 hay que renderizar y dejar "pendiente de publicar" salvo plan pago.
+
 ## Estado al 18/12 (mañana)
 - **Ejecución automática del 18/12: no se creó ni programó nada nuevo.** APAGÓN Parte 1 (EL TIMBRE) ya está programada para hoy 12:00 (IG Reel + YouTube Short, Metricool id 473768510, verificado en getScheduledPosts). TikTok sigue sin conectar.
 - Vistas IG Reels (Metricool, 18/12): LA ISLA P1 156, P2 135, P3 141, P4 2 (recién publicada); BÚNKER P12 145, P13 239, P14 473, P15 302. Comentarios: 0-1 por Reel (sin votos A/B visibles).
