@@ -6,6 +6,9 @@
 - Publicación: **1 parte por día a las 12:00** (plan gratis de Metricool, 20/mes). Si el dueño pasa a plan pago: 2 por día (12:00 y 19:00). Redes: Instagram (Reel) + YouTube (Short) + TikTok cuando esté conectado.
 - **Diciembre:** quedan 3 publicaciones del plan gratis (18, 19 y 20/12). Del 21 al 31/12, si no hay plan pago, se renderizan las partes igual y quedan en `videos/` como "pendiente de publicar".
 
+## PAUSA (pedido del dueño, 20/12)
+- **No subir ni programar más videos por ahora.** La Parte 3 de APAGÓN (20/12 12:00) fue la última publicación. La tarea diaria quedó desactivada. Para retomar: reactivar la tarea y arrancar con la Parte 4 (final) de APAGÓN (elección pendiente: A) terraza / B) sótano; por defecto B).
+
 ## Estado al 20/12 (mañana)
 - **APAGÓN Parte 3 (NO ES UNO, 30,5 s) programada para el 20/12 a las 12:00** (IG Reel + YouTube Short, Metricool id 476850489; `videos/apagon-parte3.mp4`). Parte 2 publicada el 19/12 (IG: https://www.instagram.com/reel/DhImqevIFHF/ · YouTube: https://www.youtube.com/shorts/HXxlygunoIg). Siguió ENCERRARTE EN EL BAÑO (regla de predicción; **no es un conteo de votos**: Metricool no muestra el texto de los 2 comentarios; la voz dice "Decidiste", sin cifra). TikTok sigue sin conectar.
 - **Es la ÚLTIMA publicación gratis de diciembre (20/20).** Del 21 al 31/12, si no hay plan pago, renderizar y dejar en `videos/` como "pendiente de publicar".
